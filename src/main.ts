@@ -110,19 +110,29 @@ window.addEventListener("scroll", onScroll, { passive: true });
 {
   const buttons = $$<HTMLButtonElement>(".js-reserve");
   if (LUMA_EVENT_ID) {
+    // An "evt-…" ID enables the embedded in-page checkout; a plain URL slug
+    // (e.g. "4i6hyd8c") gracefully degrades to opening the Luma event page.
+    const isCheckout = LUMA_EVENT_ID.startsWith("evt-");
     buttons.forEach((btn) => {
       const a = document.createElement("a");
       a.className = btn.className.replace("js-reserve", "").trim();
       a.textContent = btn.textContent;
-      a.href = `https://lu.ma/${LUMA_EVENT_ID}`;
-      a.setAttribute("data-luma-action", "checkout");
-      a.setAttribute("data-luma-event-id", LUMA_EVENT_ID);
+      a.href = `https://lu.ma/${LUMA_EVENT_ID.replace(/^evt-/, "")}`;
+      if (isCheckout) {
+        a.setAttribute("data-luma-action", "checkout");
+        a.setAttribute("data-luma-event-id", LUMA_EVENT_ID);
+      } else {
+        a.target = "_blank";
+        a.rel = "noopener";
+      }
       btn.replaceWith(a);
     });
-    const s = document.createElement("script");
-    s.src = "https://embed.lu.ma/checkout-button.js";
-    s.id = "luma-checkout";
-    document.body.appendChild(s);
+    if (isCheckout) {
+      const s = document.createElement("script");
+      s.src = "https://embed.lu.ma/checkout-button.js";
+      s.id = "luma-checkout";
+      document.body.appendChild(s);
+    }
   } else {
     buttons.forEach((btn) =>
       btn.addEventListener("click", () => {
@@ -161,6 +171,7 @@ window.addEventListener("scroll", onScroll, { passive: true });
       img.alt = frame.dataset.alt ?? "";
       img.loading = "lazy";
       img.decoding = "async";
+      if (frame.dataset.pos) img.style.objectPosition = frame.dataset.pos;
       frame.prepend(img);
       frame.classList.add("has-photo");
     };

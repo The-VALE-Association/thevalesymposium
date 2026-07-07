@@ -3,13 +3,14 @@
  */
 
 /**
- * Luma event ID, e.g. "evt-AbCd1234efGH".
- * Leave empty ("") until the Luma event exists: every "Reserve" button then opens
- * the "registration opens soon" dialog instead.
- * When the event is live, paste its ID here and the buttons become real Luma
- * checkout buttons (embedded checkout, opens in-page).
+ * Luma event reference. Three modes:
+ *  - ""            → "registration opens soon" dialog (waitlist mailto).
+ *  - URL slug      → e.g. "4i6hyd8c" (from https://luma.com/4i6hyd8c): buttons
+ *                    link out to the Luma event page in a new tab.
+ *  - "evt-…" ID    → full embedded in-page checkout (nicest). Find it on the
+ *                    Luma event page → Share → Embed (it shows the evt-… ID).
  */
-export const LUMA_EVENT_ID = "";
+export const LUMA_EVENT_ID = "4i6hyd8c";
 
 /** Public contact address used across the page. */
 export const CONTACT_EMAIL = "contact@thevale.eu";
