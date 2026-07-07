@@ -789,6 +789,8 @@ main, .site-head, .site-foot, .rail, .ticker { position: relative; z-index: 1; }
   display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
 }
 .foot-see-you { color: var(--orange-soft); font-style: italic; }
+.foot-legal-link { color: var(--muted); text-decoration: underline; text-underline-offset: 0.2em; }
+.foot-legal-link:hover { color: var(--orange); }
 
 /* ============================================================
    DIALOGS
