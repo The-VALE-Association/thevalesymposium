@@ -1,0 +1,74 @@
+# The VALE Symposium 2026 — symposium.thevale.eu
+
+Cinematic one-page site for **The VALE Symposium**, Hamburg, **5 December 2026**.
+Hand-built with Vite + TypeScript + vanilla CSS — no framework, no template, ~8 kB of JS.
+Snowfall, a line-drawn mountain panorama, chaptered scrollytelling, details-on-demand
+overlays, and a Luma-ready registration CTA.
+
+## Commands
+
+```bash
+npm install        # once
+npm run dev        # local dev server (http://localhost:5173)
+npm run build      # typecheck + production build → dist/
+npm run preview    # serve the production build locally
+
+node scripts/shots.mjs            # QA screenshots (desktop) → shots/
+node scripts/shots.mjs --mobile   # QA screenshots (mobile)
+node scripts/og.mjs               # regenerate public/og.png from the live hero
+```
+
+## The three switches you'll flip before launch
+
+All in **`src/config.ts`**:
+
+1. **Luma** — create the Luma event, copy its event ID (looks like `evt-AbCd1234`),
+   and set `LUMA_EVENT_ID`. Every "Reserve your free seat" button instantly becomes a
+   real embedded Luma checkout. While it's empty, buttons open a tasteful
+   "registration opens soon" dialog with a mailto fallback.
+2. **Socials** — add `{ label, url }` entries to `SOCIALS` and a FOLLOW column appears
+   in the footer. Empty array = column hidden.
+3. **Countdown target** — `EVENT_DATE_ISO` (already set to 5 Dec 2026, CET).
+
+## Photos
+
+Drop images into **`public/photos/`** using the filenames listed in
+[`public/photos/README.md`](public/photos/README.md) — the "Field notes" strip picks
+them up automatically. Until a file exists, its frame shows a designed placeholder
+(numbered poster + "photo follows"), so the site never looks broken.
+
+## Updating content
+
+Everything user-visible lives in **`index.html`** — copy is plain HTML, no build-time
+templating:
+
+- **Programme** — the `<ol class="phases">` list in `#day`. Each phase is a
+  `<details>` row: `ph-when` (time-of-day tag), `ph-title`, `ph-hint` (one-liner),
+  and `ph-body` (the expanded description). When the real timetable lands, add times
+  to `ph-when` (e.g. `10:30`).
+- **Speakers** — the `voice-card` grid in `#voices`. Swap the teaser cards for real
+  names/photos when announced.
+- **Venue** — search for "REVEALED SOON" (map label) and the copy in `#place` +
+  the travel dialog (`#d-travel`).
+- **Dialogs** (details-on-demand) — `#d-story`, `#d-travel`, `#d-vale`, `#d-waitlist`
+  at the bottom of the page.
+
+## Deploying
+
+Hosted on Vercel (team **The VALE**), project `thevalesymposium`, domain
+**symposium.thevale.eu**.
+
+- Deploys happen from this repo; `vite` is auto-detected (build → `dist/`).
+- **DNS**: in the Vercel project → Settings → Domains, add `symposium.thevale.eu`,
+  then create a `CNAME` record for `symposium` on thevale.eu's DNS pointing to
+  `cname.vercel-dns.com`. Vercel provisions the certificate automatically.
+
+## Design notes
+
+- Palette: night teal `#050E12` base, brand orange `#FFA023` as the single accent
+  (the "lanyard thread"), teal `#94DED8` for line work — per The VALE Brand Guide,
+  with an event-specific cinematic treatment.
+- Type: Roboto Condensed (titles, uppercase) + Roboto (body), self-hosted via
+  Fontsource — no external font requests.
+- Motion respects `prefers-reduced-motion` (snow off, reveals instant).
+- Small joy: click the sun in the hero panorama.
