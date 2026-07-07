@@ -28,15 +28,15 @@ await page.waitForTimeout(2600);
 await page.screenshot({ path: `${dir}/01-hero.png` });
 
 const stops = [
-  ["02-question-1", ".q-step:nth-child(1)"],
+  ["02-room", ".room-collage"],
   ["03-question-4", ".q-step:nth-child(4)"],
   ["04-day-top", "#day .h2"],
-  ["05-day-phases", ".phases"],
-  ["06-voices", "#voices .voice-grid"],
-  ["07-stats", ".stats"],
-  ["08-notes", ".strip"],
+  ["05-beat-1", ".beat:nth-child(1)"],
+  ["06-beat-3", ".beat:nth-child(3)"],
+  ["07-people", "#people .people-grid"],
+  ["08-stats", ".stats"],
   ["09-place", "#place .place-title"],
-  ["10-host", "#host"],
+  ["10-partners", ".partners"],
   ["11-seat", "#register .seat-card"],
   ["12-footer", ".site-foot"],
 ];
@@ -48,14 +48,6 @@ for (const [name, sel] of stops) {
   await page.waitForTimeout(1300);
   await page.screenshot({ path: `${dir}/${name}.png` });
 }
-
-// open a details row + a dialog for QA
-await page.evaluate(() => {
-  document.querySelector("#day .phase:nth-child(5) details")?.setAttribute("open", "");
-  document.querySelector(".phases")?.scrollIntoView({ behavior: "instant", block: "center" });
-});
-await page.waitForTimeout(600);
-await page.screenshot({ path: `${dir}/13-phase-open.png` });
 
 await page.evaluate(() => {
   const d = document.getElementById("d-story");

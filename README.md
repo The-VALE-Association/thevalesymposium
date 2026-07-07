@@ -32,22 +32,22 @@ All in **`src/config.ts`**:
 
 ## Photos
 
-Drop images into **`public/photos/`** using the filenames listed in
-[`public/photos/README.md`](public/photos/README.md) — the "Field notes" strip picks
-them up automatically. Until a file exists, its frame shows a designed placeholder
-(numbered poster + "photo follows"), so the site never looks broken.
+Photos live in **`public/photos/`** and are referenced directly from `index.html`
+in three places: the montage after the hero (`.room`), the programme beats
+(`#day`), and the People section (`#people`). See
+[`public/photos/README.md`](public/photos/README.md) for the mapping; crops are
+tuned with inline `object-position` styles on each `<img>`.
 
 ## Updating content
 
 Everything user-visible lives in **`index.html`** — copy is plain HTML, no build-time
 templating:
 
-- **Programme** — the `<ol class="phases">` list in `#day`. Each phase is a
-  `<details>` row: `ph-when` (time-of-day tag), `ph-title`, `ph-hint` (one-liner),
-  and `ph-body` (the expanded description). When the real timetable lands, add times
-  to `ph-when` (e.g. `10:30`).
-- **Speakers** — the `voice-card` grid in `#voices`. Swap the teaser cards for real
-  names/photos when announced.
+- **Programme** — the three `.beat` blocks in `#day` (when-label, title, copy,
+  photo). When the real timetable lands, extend the copy or add times to the
+  `beat-when` labels.
+- **Speakers** — the `#people` section. Swap in names, photos, and bios when
+  keynotes are announced.
 - **Venue** — search for "REVEALED SOON" (map label) and the copy in `#place` +
   the travel dialog (`#d-travel`).
 - **Dialogs** (details-on-demand) — `#d-story`, `#d-travel`, `#d-vale`, `#d-waitlist`

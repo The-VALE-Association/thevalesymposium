@@ -76,7 +76,7 @@ window.addEventListener("scroll", onScroll, { passive: true });
       }),
     { rootMargin: "-42% 0px -42% 0px" }
   );
-  ["question", "day", "voices", "place", "register"].forEach((id) => {
+  ["question", "day", "people", "place", "register"].forEach((id) => {
     const el = document.getElementById(id);
     if (el) io.observe(el);
   });
@@ -160,23 +160,6 @@ window.addEventListener("scroll", onScroll, { passive: true });
       });
     }
   }
-}
-
-/* ---------- field notes: load photos when they exist ---------- */
-{
-  $$<HTMLElement>(".frame[data-photo]").forEach((frame) => {
-    const name = frame.dataset.photo!;
-    const img = new Image();
-    img.onload = () => {
-      img.alt = frame.dataset.alt ?? "";
-      img.loading = "lazy";
-      img.decoding = "async";
-      if (frame.dataset.pos) img.style.objectPosition = frame.dataset.pos;
-      frame.prepend(img);
-      frame.classList.add("has-photo");
-    };
-    img.src = `/photos/${name}`;
-  });
 }
 
 /* ---------- elbe line: settle into place ---------- */

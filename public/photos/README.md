@@ -1,26 +1,22 @@
-# Field-notes photos
+# Event photos
 
-Drop event photos into this folder with the exact filenames below and the
-"Field notes" strip on the site picks them up automatically (no code changes,
-no rebuild of markup — the frames show styled placeholder posters until a file
-with the right name exists).
+Optimised event photos (≈1600 px long edge, EXIF stripped) used across the site.
+They are referenced directly from `index.html` via `<img src="/photos/…">` tags —
+in the montage after the hero (`.room`), the programme beats (`#day`), and the
+People section (`#people`).
 
-| Filename       | Suggested photo                                                        |
-| -------------- | ---------------------------------------------------------------------- |
-| `notes-01.jpg` | Three participants, orange lanyards, red curtain (Leadership Symposium) |
-| `notes-02.jpg` | Facilitator presenting "Tonight's Programme" on screen to a full room   |
-| `notes-03.jpg` | Hands drawing the "Key Values" mind-map on paper                        |
-| `notes-04.jpg` | Participant in plaid shirt writing notes at a table                     |
-| `notes-05.jpg` | Table of participants laughing over a flip-chart poster                 |
-| `notes-06.jpg` | "Baby Boomer / Gen X / Gen Y / Gen Z" skit on stage                     |
-| `notes-07.jpg` | The VALE team in green jumpers, red lecture-hall seats                  |
-| `notes-08.jpg` | Two people celebrating in heavy snowfall                                |
+| Filename       | Photo                                                                   |
+| -------------- | ----------------------------------------------------------------------- |
+| `notes-01.jpg` | Three participants, orange lanyards, red curtain (montage)              |
+| `notes-02.jpg` | Plenary with programme on screen (Day · morning beat)                   |
+| `notes-03.jpg` | "Key Values" mind-map on paper (Day · deep-end beat)                    |
+| `notes-04.jpg` | Participant writing mid-workshop (People)                               |
+| `notes-05.jpg` | Table of participants laughing (Day · midday beat)                      |
+| `notes-06.jpg` | Baby Boomer → Gen Z skit on stage (People)                              |
+| `notes-07.jpg` | The VALE team applauding, red lecture hall (montage)                    |
+| `notes-08.jpg` | Two people celebrating in snowfall (montage)                            |
+| `notes-09.jpg` | Quiet participant writing at a table (People)                           |
 
-Guidelines
-
-- JPG, ~1600 px on the long edge, under ~400 KB each if possible (the frames
-  render at roughly 340 × 450 px, portrait crop 3:4 works best).
-- Any photo works in any slot — captions live in `index.html` (`.strip`), so
-  reorder or reword there if you shuffle images.
-- To add a ninth frame, copy one `<figure class="frame">…</figure>` block in
-  `index.html` and point it at a new filename.
+To swap a photo, overwrite the file (keep the name) or update the `src` in
+`index.html`. Fine-tune the visible crop with the inline
+`style="object-position: X% Y%"` on the corresponding `<img>`.
