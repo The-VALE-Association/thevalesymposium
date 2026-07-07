@@ -13,7 +13,7 @@
 export const LUMA_EVENT_ID = "4i6hyd8c";
 
 /** Public contact address used across the page. */
-export const CONTACT_EMAIL = "contact@thevale.eu";
+export const CONTACT_EMAIL = "george@thevale.eu";
 
 /**
  * Social links for the footer. Leave the array empty to hide the FOLLOW column.

@@ -780,9 +780,36 @@ main, .site-head, .site-foot, .rail, .ticker { position: relative; z-index: 1; }
 .foot-col a { display: block; color: var(--txt); text-decoration: none; margin-bottom: 0.4rem; }
 .foot-col a:hover { color: var(--orange); }
 .foot-note { margin-top: 0.7rem; font-size: 0.8rem; color: var(--muted); max-width: 30ch; }
-.foot-legal {
+.foot-funding {
   max-width: 1160px;
   margin: 3rem auto 0;
+  padding-top: 2rem;
+  border-top: 1px solid var(--line);
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: clamp(1.2rem, 3vw, 2.4rem);
+  align-items: center;
+}
+.eu-emblem {
+  width: clamp(190px, 20vw, 260px);
+  height: auto;
+  background: #FFFFFF;
+  padding: 0.7rem 0.9rem;
+  border-radius: 8px;
+}
+.foot-funding p {
+  font-size: 0.74rem;
+  line-height: 1.6;
+  color: var(--muted);
+  max-width: 74ch;
+}
+@media (max-width: 640px) {
+  .foot-funding { grid-template-columns: 1fr; justify-items: start; }
+}
+
+.foot-legal {
+  max-width: 1160px;
+  margin: 2rem auto 0;
   padding-top: 1.4rem;
   border-top: 1px solid var(--line);
   font-size: 0.78rem; color: var(--muted);
