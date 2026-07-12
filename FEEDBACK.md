@@ -68,10 +68,9 @@ professional."_
 
 ## 4. Strengthen trust with testimonials
 
-- **Status:** 🔵 in progress — a `.voices` section is now live before the final CTA
-  (`#register`) with **three placeholder quotes**. They are clearly marked in the
-  `index.html` source as temporary; swap in real, consented quotes with correct
-  attribution before launch.
+- **Status:** ✅ done — a `.voices` section is live before the final CTA
+  (`#register`) with **three real testimonials** (Maz, VALE Course 2023; Aurora
+  Andersen, VALE Course 2021; Anonymous, VALE Symposium 2021).
 - **What:** Add social proof — **testimonials from previous events** and/or quotes
   from **previous speakers**.
 - **Why:** For a first-look visitor, credible quotes from past attendees/speakers
