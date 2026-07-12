@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600" width="480" height="600" role="img" aria-label="Portrait placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0B242C"/>
+      <stop offset="1" stop-color="#07181E"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="600" fill="url(#bg)"/>
+  <circle cx="240" cy="270" r="118" fill="none" stroke="#94DED8" stroke-opacity="0.22" stroke-width="2"/>
+  <text x="240" y="270" text-anchor="middle" dominant-baseline="central"
+        font-family="'Arial Narrow','Helvetica Neue',Arial,sans-serif" font-weight="700"
+        font-size="150" letter-spacing="6" fill="#FFC880">MT</text>
+  <text x="240" y="470" text-anchor="middle"
+        font-family="'Arial Narrow','Helvetica Neue',Arial,sans-serif" font-weight="700"
+        font-size="22" letter-spacing="8" fill="#9DB4B2">THE VALE</text>
+</svg>
