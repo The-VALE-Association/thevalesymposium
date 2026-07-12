@@ -2,26 +2,24 @@
 
 Portraits for the "Organising team" section (`#team` in `index.html`).
 
-The files currently in this folder are **placeholder monograms** (`.svg`). To
-show the real photos, drop each person's image in here and update the matching
-`src` in `index.html` (the section is near the bottom, just before the footer).
+The real photos live here as optimised JPGs (~1000 px long edge, ~60–100 KB
+each, EXIF-normalised). They are referenced directly from `index.html`, e.g.
+`<img src="/team/erik.jpg" …>`.
 
-| Person                   | File          | `src` in index.html      |
-| ------------------------ | ------------- | ------------------------ |
-| Erik Sundberg            | `erik.jpg`    | `/team/erik.jpg`         |
-| Markéta Forejtová        | `marketa.jpg` | `/team/marketa.jpg`      |
-| George Juan Deamer Roda  | `george.jpg`  | `/team/george.jpg`       |
-| Louisa Richter           | `louisa.jpg`  | `/team/louisa.jpg`       |
-| Mario David Tabares      | `mario.jpg`   | `/team/mario.jpg`        |
-| Lotta Oswald             | `lotta.jpg`   | `/team/lotta.jpg`        |
+| Person                   | File          |
+| ------------------------ | ------------- |
+| Erik Sundberg            | `erik.jpg`    |
+| Markéta Forejtová        | `marketa.jpg` |
+| George Juan Deamer Roda  | `george.jpg`  |
+| Louisa Richter           | `louisa.jpg`  |
+| Mario David Tabares      | `mario.jpg`   |
+| Lotta Oswald             | `lotta.jpg`   |
 
-## Specs
+## Swapping / re-cropping
 
-- Portrait crop, roughly **4:5** (e.g. 800×1000 px). The cards use
-  `object-fit: cover`, so any portrait works – it just crops to fit.
-- Optimise to ~1200 px long edge and strip EXIF, like `public/photos/`.
-- Fine-tune the visible crop with an inline `style="object-position: X% Y%"`
-  on that person's `<img>` if a face sits too high or low.
-
-Once every `.jpg` is in and the six `src` attributes point at them, the
-placeholder `.svg` files can be deleted.
+- To replace a photo, overwrite the file (keep the name). Keep it optimised –
+  a ~1000 px long edge at ~80 % JPEG quality is plenty for these cards.
+- The cards are a fixed **4:5** crop via `object-fit: cover`. Fine-tune which
+  part of the photo shows with the inline `style="object-position: X% Y%"`
+  on that person's `<img>` – lower `Y%` pulls the visible crop upward (useful
+  for full-length shots so the face isn't cut).
