@@ -76,7 +76,7 @@ window.addEventListener("scroll", onScroll, { passive: true });
       }),
     { rootMargin: "-42% 0px -42% 0px" }
   );
-  ["question", "day", "people", "place", "register"].forEach((id) => {
+  ["question", "day", "people", "place", "register", "team"].forEach((id) => {
     const el = document.getElementById(id);
     if (el) io.observe(el);
   });
