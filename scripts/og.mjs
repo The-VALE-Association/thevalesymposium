@@ -1,5 +1,5 @@
 /**
- * Generate public/og.png (1200×630) from the real hero — same fonts, same design.
+ * Generate public/og.png (1200×630) from the real hero – same fonts, same design.
  * Usage: node scripts/og.mjs   (requires a fresh `npm run build` first)
  */
 import { chromium } from "playwright-core";

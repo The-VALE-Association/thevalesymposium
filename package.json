@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "The VALE Symposium 2026 — Hamburg, 5 December 2026",
+  "description": "The VALE Symposium 2026 – Hamburg, 5 December 2026",
   "scripts": {
     "dev": "vite",
     "typecheck": "tsc --noEmit",

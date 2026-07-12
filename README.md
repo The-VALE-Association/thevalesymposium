@@ -1,7 +1,7 @@
-# The VALE Symposium 2026 — symposium.thevale.eu
+# The VALE Symposium 2026 – symposium.thevale.eu
 
 Cinematic one-page site for **The VALE Symposium**, Hamburg, **5 December 2026**.
-Hand-built with Vite + TypeScript + vanilla CSS — no framework, no template, ~8 kB of JS.
+Hand-built with Vite + TypeScript + vanilla CSS – no framework, no template, ~8 kB of JS.
 Snowfall, a line-drawn mountain panorama, chaptered scrollytelling, details-on-demand
 overlays, and a Luma-ready registration CTA.
 
@@ -22,13 +22,13 @@ node scripts/og.mjs               # regenerate public/og.png from the live hero
 
 All in **`src/config.ts`**:
 
-1. **Luma** — create the Luma event, copy its event ID (looks like `evt-AbCd1234`),
+1. **Luma** – create the Luma event, copy its event ID (looks like `evt-AbCd1234`),
    and set `LUMA_EVENT_ID`. Every "Reserve your free seat" button instantly becomes a
    real embedded Luma checkout. While it's empty, buttons open a tasteful
    "registration opens soon" dialog with a mailto fallback.
-2. **Socials** — add `{ label, url }` entries to `SOCIALS` and a FOLLOW column appears
+2. **Socials** – add `{ label, url }` entries to `SOCIALS` and a FOLLOW column appears
    in the footer. Empty array = column hidden.
-3. **Countdown target** — `EVENT_DATE_ISO` (already set to 5 Dec 2026, CET).
+3. **Countdown target** – `EVENT_DATE_ISO` (already set to 5 Dec 2026, CET).
 
 ## Photos
 
@@ -40,17 +40,17 @@ tuned with inline `object-position` styles on each `<img>`.
 
 ## Updating content
 
-Everything user-visible lives in **`index.html`** — copy is plain HTML, no build-time
+Everything user-visible lives in **`index.html`** – copy is plain HTML, no build-time
 templating:
 
-- **Programme** — the three `.beat` blocks in `#day` (when-label, title, copy,
+- **Programme** – the three `.beat` blocks in `#day` (when-label, title, copy,
   photo). When the real timetable lands, extend the copy or add times to the
   `beat-when` labels.
-- **Speakers** — the `#people` section. Swap in names, photos, and bios when
+- **Speakers** – the `#people` section. Swap in names, photos, and bios when
   keynotes are announced.
-- **Venue** — search for "REVEALED SOON" (map label) and the copy in `#place` +
+- **Venue** – search for "REVEALED SOON" (map label) and the copy in `#place` +
   the travel dialog (`#d-travel`).
-- **Dialogs** (details-on-demand) — `#d-story`, `#d-travel`, `#d-vale`, `#d-waitlist`
+- **Dialogs** (details-on-demand) – `#d-story`, `#d-travel`, `#d-vale`, `#d-waitlist`
   at the bottom of the page.
 
 ## Deploying
@@ -66,9 +66,9 @@ Hosted on Vercel (team **The VALE**), project `thevalesymposium`, domain
 ## Design notes
 
 - Palette: night teal `#050E12` base, brand orange `#FFA023` as the single accent
-  (the "lanyard thread"), teal `#94DED8` for line work — per The VALE Brand Guide,
+  (the "lanyard thread"), teal `#94DED8` for line work – per The VALE Brand Guide,
   with an event-specific cinematic treatment.
 - Type: Roboto Condensed (titles, uppercase) + Roboto (body), self-hosted via
-  Fontsource — no external font requests.
+  Fontsource – no external font requests.
 - Motion respects `prefers-reduced-motion` (snow off, reveals instant).
 - Small joy: click the sun in the hero panorama.

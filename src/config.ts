@@ -1,5 +1,5 @@
 /**
- * Site configuration — the only file you should need to touch for launch-day changes.
+ * Site configuration – the only file you should need to touch for launch-day changes.
  */
 
 /**

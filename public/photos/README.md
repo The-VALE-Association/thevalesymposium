@@ -1,7 +1,7 @@
 # Event photos
 
 Optimised event photos (≈1600 px long edge, EXIF stripped) used across the site.
-They are referenced directly from `index.html` via `<img src="/photos/…">` tags —
+They are referenced directly from `index.html` via `<img src="/photos/…">` tags –
 in the montage after the hero (`.room`), the programme beats (`#day`), and the
 People section (`#people`).
 
