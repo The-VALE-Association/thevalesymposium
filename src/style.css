@@ -638,6 +638,36 @@ main, .site-head, .site-foot, .rail, .ticker { position: relative; z-index: 1; }
   font-weight: 300;
   max-width: 56ch;
 }
+.partners-inner--stack {
+  flex-direction: column;
+  align-items: flex-start;
+}
+.partners-head { max-width: 60ch; }
+.partners-ways {
+  list-style: none;
+  margin: 0.4rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: clamp(0.9rem, 2vh, 1.3rem);
+  max-width: 68ch;
+}
+.partners-ways li {
+  color: var(--muted);
+  font-weight: 300;
+  line-height: 1.55;
+  padding-left: 1.2rem;
+  border-left: 2px solid var(--line);
+}
+.way-lead {
+  color: var(--txt);
+  font-weight: 500;
+}
+.partners-close {
+  color: var(--muted);
+  font-weight: 300;
+  max-width: 60ch;
+}
+.partners-close a { color: var(--txt); }
 
 /* ============================================================
    HOSTED BY
