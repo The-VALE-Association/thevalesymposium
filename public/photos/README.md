@@ -3,8 +3,8 @@
 Optimised event photos (≈1600 px long edge, EXIF stripped) used across the site.
 They are referenced directly from `index.html` via `<img src="/photos/…">` tags –
 in the full-bleed establishing shot straight after the hero (`.showcase`), the
-photo montage below it (`.room`), the programme beats (`#day`), and the People
-section (`#people`).
+programme beats (`#day`), the People section (`#people`), and the photo montage
+before the registration section (`.room`).
 
 | Filename       | Photo                                                                   |
 | -------------- | ----------------------------------------------------------------------- |

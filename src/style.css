@@ -299,6 +299,13 @@ main, .site-head, .site-foot, .rail, .ticker { position: relative; z-index: 1; }
   font-weight: 300;
   font-size: clamp(1rem, 2vw, 1.22rem);
 }
+.hero-host {
+  margin: clamp(0.9rem, 2.2vh, 1.4rem) auto 0;
+  font-weight: 300;
+  font-size: clamp(0.88rem, 1.7vw, 1.02rem);
+  color: var(--muted);
+}
+.hero-host strong { font-weight: 500; color: var(--txt); }
 .hero-cta {
   margin-top: clamp(1.8rem, 4.5vh, 3rem);
   display: flex; gap: 1rem; justify-content: center; align-items: center; flex-wrap: wrap;
@@ -319,6 +326,33 @@ main, .site-head, .site-foot, .rail, .ticker { position: relative; z-index: 1; }
   45% { transform: scaleY(1); transform-origin: top; }
   55% { transform: scaleY(1); transform-origin: bottom; }
   100% { transform: scaleY(0); transform-origin: bottom; }
+}
+
+/* ---------- at a glance ---------- */
+.glance {
+  border-block: 1px solid var(--line);
+  background: rgba(7, 24, 30, 0.4);
+  padding: clamp(1.5rem, 4vh, 2.4rem) clamp(1.2rem, 4vw, 3rem);
+}
+.glance-grid {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: flex; flex-wrap: wrap;
+  justify-content: center;
+  gap: clamp(1.4rem, 3.5vw, 3.6rem);
+}
+.glance-grid > div { max-width: 26ch; }
+.glance dt {
+  margin-bottom: 0.5rem;
+  font-family: var(--font-display);
+  font-size: 0.64rem; letter-spacing: 0.28em;
+  color: var(--orange);
+}
+.glance dd {
+  font-weight: 300;
+  font-size: 0.96rem;
+  line-height: 1.5;
+  color: var(--txt);
 }
 
 /* ---------- ticker ---------- */
@@ -406,7 +440,7 @@ main, .site-head, .site-foot, .rail, .ticker { position: relative; z-index: 1; }
   text-align: center;
 }
 .q-step {
-  min-height: 86svh;
+  min-height: clamp(380px, 62svh, 640px);
   display: grid; place-items: center;
   padding: 0 1.4rem;
 }

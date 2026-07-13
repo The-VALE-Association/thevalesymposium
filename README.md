@@ -33,8 +33,9 @@ All in **`src/config.ts`**:
 ## Photos
 
 Photos live in **`public/photos/`** and are referenced directly from `index.html`
-in three places: the montage after the hero (`.room`), the programme beats
-(`#day`), and the People section (`#people`). See
+in four places: the establishing shot after the hero (`.showcase`), the programme
+beats (`#day`), the People section (`#people`), and the montage before the
+registration section (`.room`). See
 [`public/photos/README.md`](public/photos/README.md) for the mapping; crops are
 tuned with inline `object-position` styles on each `<img>`.
 

@@ -50,7 +50,7 @@
       "@type": "Offer",
       "price": "0",
       "priceCurrency": "EUR",
-      "availability": "https://schema.org/PreOrder",
+      "availability": "https://schema.org/InStock",
       "url": "https://symposium.thevale.eu/"
     }
   }
@@ -74,12 +74,12 @@
 
   <!-- Chapter rail -->
   <nav class="rail" aria-label="Chapters">
-    <a href="#question" data-rail><span>01</span><i></i><b>The Question</b></a>
-    <a href="#day"      data-rail><span>02</span><i></i><b>The Day</b></a>
-    <a href="#people"   data-rail><span>03</span><i></i><b>The People</b></a>
-    <a href="#place"    data-rail><span>04</span><i></i><b>The Place</b></a>
-    <a href="#register" data-rail><span>05</span><i></i><b>The Seat</b></a>
-    <a href="#team"     data-rail><span>06</span><i></i><b>The Team</b></a>
+    <a href="#question" data-rail><span>01</span><i></i><b>Theme</b></a>
+    <a href="#day"      data-rail><span>02</span><i></i><b>Programme</b></a>
+    <a href="#people"   data-rail><span>03</span><i></i><b>People</b></a>
+    <a href="#place"    data-rail><span>04</span><i></i><b>Venue</b></a>
+    <a href="#register" data-rail><span>05</span><i></i><b>Register</b></a>
+    <a href="#team"     data-rail><span>06</span><i></i><b>Team</b></a>
   </nav>
 
   <main id="main">
@@ -117,12 +117,27 @@
           One day on leading with your values when half the work happens online.
           Keynotes, peer-led workshops, and the kind of conversation a video call can’t hold.
         </p>
+        <p class="hero-host" data-reveal>
+          Hosted by <strong>The VALE</strong> – a non-profit training young leaders
+          across Europe since 2018.
+        </p>
         <div class="hero-cta" data-reveal>
           <button class="btn btn-lg js-reserve" type="button">Reserve your free seat</button>
         </div>
       </div>
 
       <p class="scroll-cue" aria-hidden="true"><span></span>SCROLL</p>
+    </section>
+
+    <!-- ============ AT A GLANCE ============ -->
+    <section class="glance" aria-label="The Symposium at a glance">
+      <dl class="glance-grid" data-reveal-group>
+        <div><dt>WHEN</dt><dd>Saturday, 5 December 2026 – one full day, morning to evening</dd></div>
+        <div><dt>WHERE</dt><dd>Hamburg – venue announced with the programme</dd></div>
+        <div><dt>WHO</dt><dd>Youth workers, practitioners, founders, volunteers – and the curious</dd></div>
+        <div><dt>ENTRY</dt><dd>Free, limited seats – registration via Luma</dd></div>
+        <div><dt>LANGUAGE</dt><dd>English</dd></div>
+      </dl>
     </section>
 
     <!-- ============ ESTABLISHING SHOT ============ -->
@@ -146,27 +161,14 @@
       </div>
     </div>
 
-    <!-- ============ THE ROOM (photo montage) ============ -->
-    <section class="room" aria-label="Scenes from The VALE">
-      <div class="room-collage" data-reveal-group>
-        <figure class="ph ph-a">
-          <img src="/photos/notes-01.jpg" alt="Three participants in orange lanyards deep in conversation at The VALE Symposium" loading="lazy" decoding="async" />
-        </figure>
-        <figure class="ph ph-c">
-          <img src="/photos/notes-08.jpg" alt="Two people celebrating with raised arms in heavy snowfall" loading="lazy" decoding="async" />
-        </figure>
-      </div>
-    </section>
-
-    <!-- ============ 01 · THE QUESTION ============ -->
+    <!-- ============ 01 · THE THEME ============ -->
     <section class="question" id="question" aria-labelledby="q-title">
-      <h2 class="visually-hidden" id="q-title">The question</h2>
-      <p class="chapter-mark" data-reveal>01 – THE QUESTION</p>
+      <h2 class="visually-hidden" id="q-title">The theme</h2>
+      <p class="chapter-mark" data-reveal>01 – THE THEME</p>
 
       <div class="q-steps">
         <div class="q-step"><p>You lead people you mostly meet <em>through a screen.</em></p></div>
-        <div class="q-step"><p>The meetings moved online. The conflicts. The care. <em>Half of everything.</em></p></div>
-        <div class="q-step"><p>But values don’t transmit by themselves. <em>Neither does trust.</em></p></div>
+        <div class="q-step"><p>The meetings moved online. So did the conflicts, and the care. But values don’t transmit by themselves. <em>Neither does trust.</em></p></div>
         <div class="q-step"><p>So what does value-driven leadership <em>look like now?</em></p></div>
         <div class="q-step q-step-last">
           <p>We’re giving that question one full day. One room. <em>Hamburg.</em></p>
@@ -178,7 +180,7 @@
     <!-- ============ 02 · THE DAY ============ -->
     <section class="day" id="day" aria-labelledby="day-title">
       <div class="day-inner">
-        <p class="chapter-mark chapter-mark-ink" data-reveal>02 – THE DAY</p>
+        <p class="chapter-mark chapter-mark-ink" data-reveal>02 – THE PROGRAMME</p>
         <h2 class="h2" id="day-title" data-reveal>ONE DAY,<br />BUILT LIKE A JOURNEY.</h2>
         <p class="day-lede" data-reveal>
           From first coffee to last conversation. The full programme lands in
@@ -192,12 +194,11 @@
             </figure>
             <div class="beat-body">
               <p class="beat-when">MORNING</p>
-              <h3 class="beat-title">LAND, THEN LAUNCH.</h3>
+              <h3 class="beat-title">ARRIVAL &amp; OPENING PLENARY.</h3>
               <p class="beat-copy">
                 Doors, warm drinks, and time to find your people. Then the whole room in one
-                plenary, with the year’s question on the table – followed by something we’re
-                keeping under wraps for now. We’ve decided we
-                like the mystery. Expect to be out of your chair.
+                plenary, with the year’s question on the table – and an opening session
+                designed to get you out of your chair.
               </p>
             </div>
           </article>
@@ -208,10 +209,10 @@
             </figure>
             <div class="beat-body">
               <p class="beat-when">MIDDAY</p>
-              <h3 class="beat-title">THE TABLE.</h3>
+              <h3 class="beat-title">LUNCH, TOGETHER.</h3>
               <p class="beat-copy">
-                Lunch, together, unhurried. Half the best conversations
-                happen over food – so we gave them their own slot.
+                An unhurried lunch break. Half the best conversations happen over food –
+                so we gave them their own slot. Catering details land with the full programme.
               </p>
             </div>
           </article>
@@ -222,7 +223,7 @@
             </figure>
             <div class="beat-body">
               <p class="beat-when">AFTERNOON, INTO EVENING</p>
-              <h3 class="beat-title">THE DEEP END.</h3>
+              <h3 class="beat-title">KEYNOTES &amp; WORKSHOPS.</h3>
               <p class="beat-copy">
                 Keynotes worth showing up early for. Rounds of peer-led workshops in small
                 rooms – real questions, ideas you can actually use next week. Quiet corners
@@ -233,9 +234,9 @@
           </article>
         </div>
 
-                <p class="day-note" data-reveal>
-          This is the shape, not the timetable. A few things will stay deliberately unannounced
-          until later – stay tuned!
+        <p class="day-note" data-reveal>
+          This is the shape, not the timetable. Exact times, rooms, and speakers land
+          with the full programme.
         </p>
       </div>
     </section>
@@ -247,14 +248,18 @@
           <p class="chapter-mark" data-reveal>03 – THE PEOPLE</p>
           <h2 class="h2" id="pp-title" data-reveal>PEOPLE,<br />NOT PANELS.</h2>
           <p class="people-lede" data-reveal>
-            Anyone can take a seat – the Symposium is free and open to all. At its core is a cohort of
-            <strong>fifty youth leaders from across Europe</strong>, joined by practitioners, partner
-            organisations, and anyone curious enough to show up. Many of the workshops are led by people
-            in the room, sharing the tools, dilemmas, and breakthroughs of their own work.
-            Learning by teaching, at scale.
+            Anyone can take a seat – the Symposium is free and open to all, and everyone who
+            registers takes part fully: in the workshops, at the table, in the conversation.
+            When we say <strong>youth leaders</strong>, we mean the people who power youth
+            organisations – volunteers, trainers, founders, board members – whatever their
+            age or job title.
           </p>
           <p class="people-lede" data-reveal>
-            Keynote names land ahead of December. Reserve a seat and you’ll hear them first.
+            Anchoring the room is a cohort of <strong>fifty youth leaders from across Europe</strong>,
+            joined by practitioners, partner organisations, and anyone curious enough to show up.
+            Many of the workshops are led by people in the room, sharing the tools, dilemmas, and
+            breakthroughs of their own work. Keynote names land ahead of December – reserve a seat
+            and you’ll hear them first.
           </p>
           <p class="people-welcome" data-reveal>
             Whether you come to learn, to teach, or simply to think out loud with people
@@ -278,14 +283,14 @@
         <div><dt>2018</dt><dd>TRAINING LEADERS SINCE</dd></div>
         <div><dt>130+</dt><dd>PROGRAMME ALUMNI</dd></div>
         <div><dt>29</dt><dd>NATIONALITIES</dd></div>
-        <div><dt>1,500+</dt><dd>PEOPLE REACHED</dd></div>
+        <div><dt>1,800+</dt><dd>PEOPLE REACHED</dd></div>
         <div><dt>5TH</dt><dd>SYMPOSIUM</dd></div>
       </dl>
     </section>
 
     <!-- ============ 04 · THE PLACE ============ -->
     <section class="place" id="place" aria-labelledby="p-title">
-      <p class="chapter-mark" data-reveal>04 – THE PLACE</p>
+      <p class="chapter-mark" data-reveal>04 – THE VENUE</p>
       <h2 class="place-title" id="p-title" data-reveal>HAMBURG</h2>
       <p class="place-coords" data-reveal>53.55° N&ensp;–&ensp;9.99° E</p>
       <svg class="elbe" viewBox="0 0 900 140" aria-hidden="true" data-reveal>
@@ -306,28 +311,6 @@
       </div>
     </section>
 
-    <!-- ============ PARTNERS ============ -->
-    <section class="partners" aria-labelledby="pa-title">
-      <div class="partners-inner partners-inner--split">
-        <div class="partners-top">
-          <div class="partners-head">
-            <p class="chapter-mark partners-mark">BUILT WITH PARTNERS</p>
-            <h2 class="partners-title" id="pa-title">This Symposium will be only as good as the network behind it.</h2>
-          </div>
-          <div class="partners-cta">
-            <p class="partners-copy">If you believe in the cause, there are many ways to be part of it. If any of this resonates, write to George at <a href="mailto:george@thevale.eu">george@thevale.eu</a> — we would love to talk.</p>
-            <a class="btn-ghost" href="mailto:george@thevale.eu?subject=Partnering%20–%20The%20VALE%20Symposium%202026">Partner with us →</a>
-          </div>
-        </div>
-        <ul class="partners-ways">
-          <li><span class="way-lead">Backing the Symposium.</span> Sponsoring the catering, the venue, travel grants for participants from further afield, the keynote, or the documentation that lets the day’s ideas travel beyond the room.</li>
-          <li><span class="way-lead">Bringing your people.</span> Opening the doors of your network so the right Hamburg practitioners, NGO leaders, and civil society colleagues can be in the room.</li>
-          <li><span class="way-lead">Contributing to the programme.</span> Proposing a speaker, a workshop, or a perspective from your field that belongs in this conversation.</li>
-          <li><span class="way-lead">Lending what you’ve got.</span> A venue we should know about, AV gear, design work, documentation skills, or anything else that helps us put on a Symposium worthy of the topic.</li>
-        </ul>
-      </div>
-    </section>
-
     <!-- ============ HOSTED BY ============ -->
     <section class="host" id="host" aria-labelledby="h-title">
       <img class="host-mark" src="/logos/vale-lockup-white.svg" alt="The VALE" width="170" height="205" data-reveal />
@@ -341,6 +324,28 @@
       <div class="host-cta" data-reveal>
         <button class="btn-ghost" type="button" data-dialog="d-vale">More about The VALE</button>
         <a class="btn-ghost" href="https://www.thevale.eu" target="_blank" rel="noopener">thevale.eu ↗</a>
+      </div>
+    </section>
+
+    <!-- ============ PARTNERS ============ -->
+    <section class="partners" aria-labelledby="pa-title">
+      <div class="partners-inner partners-inner--split">
+        <div class="partners-top">
+          <div class="partners-head">
+            <p class="chapter-mark partners-mark">BUILT WITH PARTNERS</p>
+            <h2 class="partners-title" id="pa-title">This Symposium will only be as good as the network behind it.</h2>
+          </div>
+          <div class="partners-cta">
+            <p class="partners-copy">If you believe in the cause, there are many ways to be part of it. If any of this resonates, write to George at <a href="mailto:george@thevale.eu">george@thevale.eu</a> — we would love to talk.</p>
+            <a class="btn-ghost" href="mailto:george@thevale.eu?subject=Partnering%20–%20The%20VALE%20Symposium%202026">Partner with us →</a>
+          </div>
+        </div>
+        <ul class="partners-ways">
+          <li><span class="way-lead">Backing the Symposium.</span> Sponsoring the catering, the venue, travel grants for participants from further afield, the keynote, or the documentation that lets the day’s ideas travel beyond the room.</li>
+          <li><span class="way-lead">Bringing your people.</span> Opening the doors of your network so the right Hamburg practitioners, NGO leaders, and civil society colleagues can be in the room.</li>
+          <li><span class="way-lead">Contributing to the programme.</span> Proposing a speaker, a workshop, or a perspective from your field that belongs in this conversation.</li>
+          <li><span class="way-lead">Lending what you’ve got.</span> A venue we should know about, AV gear, design work, documentation skills, or anything else that helps us put on a Symposium worthy of the topic.</li>
+        </ul>
       </div>
     </section>
 
@@ -391,10 +396,22 @@
       </div>
     </section>
 
-    <!-- ============ 05 · THE SEAT ============ -->
+    <!-- ============ THE ROOM (photo montage) ============ -->
+    <section class="room" aria-label="Scenes from The VALE">
+      <div class="room-collage" data-reveal-group>
+        <figure class="ph ph-a">
+          <img src="/photos/notes-01.jpg" alt="Three participants in orange lanyards deep in conversation at The VALE Symposium" loading="lazy" decoding="async" />
+        </figure>
+        <figure class="ph ph-c">
+          <img src="/photos/notes-08.jpg" alt="Two people celebrating with raised arms in heavy snowfall" loading="lazy" decoding="async" />
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ 05 · REGISTER ============ -->
     <section class="seat" id="register" aria-labelledby="s-title">
-      <p class="chapter-mark" data-reveal>05 – THE SEAT</p>
-      <h2 class="seat-title" id="s-title" data-reveal>CLEAR YOUR<br />CALENDAR.</h2>
+      <p class="chapter-mark" data-reveal>05 – REGISTER</p>
+      <h2 class="seat-title" id="s-title" data-reveal>RESERVE<br />YOUR SEAT.</h2>
 
       <div class="count" role="timer" aria-label="Countdown to 5 December 2026" data-reveal>
         <div><b id="cd-d">–</b><span>DAYS</span></div>
@@ -408,8 +425,8 @@
           <span>FREE ENTRY</span><span>LIMITED SEATS</span><span>REGISTRATION VIA LUMA</span>
         </p>
         <p class="seat-copy">
-          Saturday, 5 December 2026 – one day in Hamburg. Registration opens soon;
-          seats are limited by the venue, not by our enthusiasm. When it’s full, it’s full.
+          Saturday, 5 December 2026 – one day in Hamburg. Seats are free and limited
+          by the venue, not by our enthusiasm. When it’s full, it’s full.
         </p>
         <button class="btn btn-xl js-reserve" type="button">Reserve your free seat</button>
         <p class="seat-fine">
@@ -421,8 +438,8 @@
     <!-- ============ THE TEAM ============ -->
     <section class="team" id="team" aria-labelledby="team-title">
       <div class="team-inner">
-        <p class="chapter-mark" data-reveal>06 – THE ORGANISING TEAM</p>
-        <h2 class="h2" id="team-title" data-reveal>THE HANDS<br />BEHIND THE DAY.</h2>
+        <p class="chapter-mark" data-reveal>06 – THE TEAM</p>
+        <h2 class="h2" id="team-title" data-reveal>THE ORGANISING<br />TEAM.</h2>
         <p class="team-lede" data-reveal>
           A crew from five different countries putting the Symposium together.
           Got a question? Write to the person who owns it.
@@ -579,15 +596,15 @@
     creation of aware, skilled, and value-driven leaders for a peaceful, inclusive, and
     sustainable world.</p>
     <p>To this end, The VALE holds residential training courses and arranges thematic seminars
-    and workshops, both in person and online. Since 2021, almost a thousand people have taken
+    and workshops, both in person and online. Since 2018, more than 1,800 people have taken
     part in its educational activities – and its programme alumni now span 29 nationalities.</p>
     <p class="dlg-small"><a href="https://www.thevale.eu" target="_blank" rel="noopener">thevale.eu ↗</a></p>
   </dialog>
 
   <dialog class="dlg" id="d-waitlist" aria-labelledby="d-waitlist-t">
     <button class="dlg-x" type="button" data-close aria-label="Close">✕</button>
-    <h3 id="d-waitlist-t">REGISTRATION OPENS SOON</h3>
-    <p>We’re finalising registration via Luma. Until it opens, drop us a line and we’ll make
+    <h3 id="d-waitlist-t">REGISTRATION</h3>
+    <p>Online registration isn’t open at this moment. Drop us a line and we’ll make
     sure you hear the moment seats go live – first.</p>
     <p><a class="btn" href="mailto:george@thevale.eu?subject=Save%20me%20a%20seat%20–%20The%20VALE%20Symposium%202026">Save me a seat →</a></p>
     <p class="dlg-small">Free entry · Limited seats · Hamburg, 5 December 2026</p>
