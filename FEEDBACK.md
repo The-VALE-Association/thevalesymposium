@@ -142,11 +142,29 @@ Second batch of feedback from the team, framed as a to-do checklist.
   - **Effort:** Small — but **George J. Deamer decides**, since it's his picture.
   - **Open question:** Confirm with George which photo he wants before we swap.
 
+- [x] **10. Single point of contact — George only** ✅ done
+  - **Status:** ✅ done — team section kept, but per-member emails removed for
+    everyone except George; George's role now reads "Logistics & Merchandise ·
+    **Main point of contact**". (Erik + Marky agreed.)
+  - **What:** Only surface **George's** contact info on the page and let him be the
+    event contact — keep the full team section, just without individual email
+    addresses.
+  - **Why:** Multiple contact addresses are confusing; a single point of contact is
+    clearer.
+  - **Where:** `#people` team grid in `index.html` (removed 5 `.member-mail` links:
+    Erik, Markéta, Louisa, Mario, Lotta). George's `george@thevale.eu` links
+    elsewhere on the page (pitch, partner, questions, footer, waitlist) were already
+    his and are unchanged.
+  - **Effort:** Small.
+  - **Note:** Marky suggested "main point of contact **or similar**" — currently
+    appended to George's role line; easy to reword (e.g. a separate label) if
+    preferred.
+
 ---
 
 ## Discussion / next steps
 
-- #6, #7 are done (copy fixes, live in `index.html`). #4 is done (testimonials).
+- #6, #7, #10 are done (live in `index.html`). #4 is done (testimonials).
 - Remaining: #1 is a quick low-risk copy fix; #2 is high-value-for-effort; #3, #5
   depend on content/assets we may not have yet.
 - #8, #9 are blocked on the right photos (and #9 on George's approval).
