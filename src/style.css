@@ -693,6 +693,50 @@ main, .site-head, .site-foot, .rail, .ticker { position: relative; z-index: 1; }
   font-weight: 300;
   max-width: 56ch;
 }
+.partners-inner--split {
+  display: grid;
+  gap: clamp(2.4rem, 5vh, 3.6rem);
+}
+.partners-top {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: end;
+  gap: clamp(2rem, 6vw, 5rem);
+  padding-bottom: clamp(1.8rem, 4vh, 2.6rem);
+  border-bottom: 1px solid var(--line);
+}
+.partners-cta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.4rem;
+}
+.partners-cta .partners-copy { margin-top: 0; max-width: 46ch; }
+.partners-cta .partners-copy a { color: var(--txt); }
+.partners-ways {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1.4rem, 3vw, 2.6rem) clamp(2rem, 6vw, 5rem);
+}
+.partners-ways li {
+  color: var(--muted);
+  font-weight: 300;
+  line-height: 1.55;
+  padding-left: 1.2rem;
+  border-left: 2px solid var(--line);
+}
+.way-lead {
+  color: var(--txt);
+  font-weight: 500;
+}
+
+@media (max-width: 760px) {
+  .partners-top { grid-template-columns: 1fr; align-items: start; }
+  .partners-ways { grid-template-columns: 1fr; }
+}
 
 /* ============================================================
    HOSTED BY
