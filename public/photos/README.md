@@ -8,12 +8,12 @@ People section (`#people`).
 | Filename       | Photo                                                                   |
 | -------------- | ----------------------------------------------------------------------- |
 | `notes-01.jpg` | Three participants, orange lanyards, red curtain (montage)              |
-| `notes-02.jpg` | Plenary with programme on screen (Day · morning beat)                   |
+| `notes-02.jpg` | Speaker presenting the programme to the room (montage centre)           |
 | `notes-03.jpg` | "Key Values" mind-map on paper (Day · deep-end beat)                    |
 | `notes-04.jpg` | Participant writing mid-workshop (People)                               |
 | `notes-05.jpg` | Table of participants laughing (Day · midday beat)                      |
 | `notes-06.jpg` | Baby Boomer → Gen Z skit on stage (People)                              |
-| `notes-07.jpg` | The VALE team applauding, red lecture hall (montage)                    |
+| `notes-07.jpg` | The VALE team applauding, red lecture hall (Day · morning beat)         |
 | `notes-08.jpg` | Two people celebrating in snowfall (montage)                            |
 | `notes-09.jpg` | Quiet participant writing at a table (People)                           |
 
