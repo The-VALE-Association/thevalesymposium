@@ -28,6 +28,7 @@ await page.waitForTimeout(2600);
 await page.screenshot({ path: `${dir}/01-hero.png` });
 
 const stops = [
+  ["01b-showcase", ".showcase-figure"],
   ["02-room", ".room-collage"],
   ["03-question-4", ".q-step:nth-child(4)"],
   ["04-day-top", "#day .h2"],

@@ -342,6 +342,63 @@ main, .site-head, .site-foot, .rail, .ticker { position: relative; z-index: 1; }
 @keyframes tick { to { transform: translateX(-50%); } }
 
 /* ============================================================
+   ESTABLISHING SHOT  (full-bleed, straight after the hero)
+   ============================================================ */
+.showcase { position: relative; overflow: hidden; }
+.showcase-figure {
+  position: relative;
+  margin: 0;
+  height: clamp(360px, 78svh, 800px);
+  overflow: hidden;
+  background: var(--night-2);
+}
+.showcase-img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  object-position: 60% 42%;
+  transform: scale(1.06);
+  transition: transform 1.8s var(--ease-out);
+}
+.showcase-figure.is-in .showcase-img { transform: scale(1); }
+/* On a phone the frame turns tall, so pull the crop toward the speaker
+   to keep the human focal point in view. */
+@media (max-width: 620px) {
+  .showcase-figure { height: clamp(340px, 58svh, 520px); }
+  .showcase-img { object-position: 72% 50%; }
+}
+.showcase-figure::after {
+  content: "";
+  position: absolute; inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(180deg, rgba(5, 14, 18, 0.5), rgba(5, 14, 18, 0) 24%),
+    linear-gradient(0deg, rgba(5, 14, 18, 0.92), rgba(5, 14, 18, 0) 48%);
+}
+.showcase-cap {
+  position: absolute;
+  left: clamp(1.3rem, 5vw, 4rem);
+  right: clamp(1.3rem, 5vw, 4rem);
+  bottom: clamp(1.2rem, 4vw, 2.6rem);
+  z-index: 1;
+  max-width: 46ch;
+  color: var(--txt);
+  font-weight: 300;
+  font-size: clamp(0.98rem, 1.9vw, 1.22rem);
+  line-height: 1.5;
+  text-shadow: 0 1px 24px rgba(0, 0, 0, 0.55);
+}
+.showcase-tag {
+  display: block;
+  margin-bottom: 0.55rem;
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  font-size: clamp(0.66rem, 1.4vw, 0.76rem);
+  color: var(--orange);
+}
+
+/* ============================================================
    01 · THE QUESTION
    ============================================================ */
 .question {
@@ -541,14 +598,12 @@ main, .site-head, .site-foot, .rail, .ticker { position: relative; z-index: 1; }
   pointer-events: none;
   background: linear-gradient(200deg, rgba(5, 14, 18, 0) 62%, rgba(5, 14, 18, 0.35));
 }
-.ph-a { grid-column: 1 / 5; grid-row: 1; aspect-ratio: 3 / 4; transform: rotate(-2deg) translateY(1.6rem); z-index: 1; }
-.ph-b { grid-column: 4 / 10; grid-row: 1; aspect-ratio: 3 / 2; transform: translateY(-0.8rem); z-index: 2; }
-.ph-c { grid-column: 9 / 13; grid-row: 1; aspect-ratio: 3 / 4; transform: rotate(2deg) translateY(2.6rem); z-index: 3; }
+.ph-a { grid-column: 2 / 8; grid-row: 1; aspect-ratio: 3 / 4; transform: rotate(-2deg) translateY(1.4rem); z-index: 1; }
+.ph-c { grid-column: 7 / 12; grid-row: 1; aspect-ratio: 3 / 4; transform: rotate(2deg) translateY(-0.4rem); z-index: 2; }
 @media (max-width: 760px) {
   .room-collage { grid-template-columns: 1fr 1fr; gap: 1rem; align-items: start; }
   .ph-a { grid-column: 1; grid-row: auto; transform: rotate(-1.4deg); }
-  .ph-b { grid-column: 1 / 3; grid-row: 1; transform: none; }
-  .ph-c { grid-column: 2; grid-row: auto; transform: rotate(1.4deg); }
+  .ph-c { grid-column: 2; grid-row: auto; transform: rotate(1.4deg) translateY(1.2rem); }
 }
 
 /* ============================================================

@@ -2,13 +2,14 @@
 
 Optimised event photos (≈1600 px long edge, EXIF stripped) used across the site.
 They are referenced directly from `index.html` via `<img src="/photos/…">` tags –
-in the montage after the hero (`.room`), the programme beats (`#day`), and the
-People section (`#people`).
+in the full-bleed establishing shot straight after the hero (`.showcase`), the
+photo montage below it (`.room`), the programme beats (`#day`), and the People
+section (`#people`).
 
 | Filename       | Photo                                                                   |
 | -------------- | ----------------------------------------------------------------------- |
 | `notes-01.jpg` | Three participants, orange lanyards, red curtain (montage)              |
-| `notes-02.jpg` | Speaker presenting the programme to the room (montage centre)           |
+| `notes-02.jpg` | Speaker presenting the programme to the room (establishing shot, top)    |
 | `notes-03.jpg` | "Key Values" mind-map on paper (Day · deep-end beat)                    |
 | `notes-04.jpg` | Participant writing mid-workshop (People)                               |
 | `notes-05.jpg` | Table of participants laughing (Day · midday beat)                      |
