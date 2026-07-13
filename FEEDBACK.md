@@ -84,8 +84,72 @@ professional."_
 
 ---
 
+# Round 2 — page review (checklist)
+
+Second batch of feedback from the team, framed as a to-do checklist.
+
+- [ ] **5. Match the Symposium brand colours (not just VALE)**
+  - **Status:** 🟡 proposed
+  - **What:** The site currently leans heavily on the VALE palette. It looks good
+    and VALE-coded is fine, but we have **specific Symposium colours** — nudge the
+    design to match those better.
+  - **Why:** Stronger identity for the event itself, distinct from the parent VALE
+    brand.
+  - **Where:** Palette is defined in `src/style.css` / CSS custom properties (see
+    "Design notes" in `README.md`: night teal `#050E12`, brand orange `#FFA023`,
+    teal `#94DED8`). Would need the official Symposium colour values.
+  - **Effort:** Medium — mostly a palette swap, but needs care so contrast/legibility
+    hold.
+  - **Open question:** What are the exact Symposium colour hex values, and do they
+    replace or complement the VALE accent?
+
+- [ ] **6. "Autumn 2026" → "December 2026"**
+  - **Status:** 🟡 proposed
+  - **What:** Under **02 – the day** and **03 – the people** it says "autumn 2026".
+    Change to **"December 2026"**.
+  - **Why:** Early December is technically autumn, but readers won't picture December
+    when they read "autumn 2026" — it reads as too early/vague.
+  - **Where:** `index.html` — "autumn 2026" appears at line 175 ("autumn 2026 – here
+    is the arc of it"), line 245 ("Keynote names land in autumn…"), and line 420
+    ("the final programme in autumn 2026"). Review each; at minimum update the two
+    the team flagged.
+  - **Effort:** Small.
+  - **Open question:** Do we change *every* "autumn" mention or only the two flagged
+    spots?
+
+- [ ] **7. "Planning board" → "team"**
+  - **Status:** 🟡 proposed
+  - **What:** Under **morning** it says "planning board". We don't refer to ourselves
+    as a board — say **"team"** instead.
+  - **Why:** Accuracy — matches how we actually describe ourselves.
+  - **Where:** `index.html` line 189 ("planning board only calls…").
+  - **Effort:** Small.
+
+- [ ] **8. Update Lotta's photo**
+  - **Status:** 🟡 proposed
+  - **What:** Replace the picture of **Lotta** with the picture we currently use on
+    the (main) website. _(Requested by Lotta.)_
+  - **Why:** Consistency with current branding; her preferred photo.
+  - **Where:** People section (`#people`) in `index.html` + asset in
+    `public/photos/`.
+  - **Effort:** Small — needs the correct image file.
+  - **Open question:** Which exact photo / where is the current-website version?
+
+- [ ] **9. Update George's photo (his call)**
+  - **Status:** ⚪ parked — needs George's sign-off
+  - **What:** Change the picture of **George** to one where he looks into the camera.
+  - **Why:** More engaging portrait.
+  - **Where:** People section (`#people`) in `index.html` + asset in
+    `public/photos/`.
+  - **Effort:** Small — but **George J. Deamer decides**, since it's his picture.
+  - **Open question:** Confirm with George which photo he wants before we swap.
+
+---
+
 ## Discussion / next steps
 
-- Prioritise: #1 is quick and low-risk; #2 is high-value-for-effort; #3 and #4
-  depend on content we may not have yet.
+- Prioritise: #1, #6, #7 are quick and low-risk copy fixes; #2 is
+  high-value-for-effort; #3, #4, #5 depend on content/assets we may not have yet.
+- #6, #7 are safe to action now. #8, #9 are blocked on the right photos (and #9 on
+  George's approval).
 - Decide which of these we commit to before launch vs. park for later.
