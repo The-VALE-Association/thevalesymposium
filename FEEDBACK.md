@@ -103,26 +103,24 @@ Second batch of feedback from the team, framed as a to-do checklist.
   - **Open question:** What are the exact Symposium colour hex values, and do they
     replace or complement the VALE accent?
 
-- [ ] **6. "Autumn 2026" → "December 2026"**
-  - **Status:** 🟡 proposed
+- [x] **6. "Autumn 2026" → "December 2026"** ✅ done
+  - **Status:** ✅ done — updated all three mentions in `index.html`:
+    - `#day` lede ("The full programme lands in **December 2026**")
+    - `#people` ("Keynote names land **ahead of December**" — kept as an
+      *announcement* timing so it doesn't imply names drop in the event month)
+    - travel dialog ("the final programme in **December 2026**")
   - **What:** Under **02 – the day** and **03 – the people** it says "autumn 2026".
     Change to **"December 2026"**.
   - **Why:** Early December is technically autumn, but readers won't picture December
     when they read "autumn 2026" — it reads as too early/vague.
-  - **Where:** `index.html` — "autumn 2026" appears at line 175 ("autumn 2026 – here
-    is the arc of it"), line 245 ("Keynote names land in autumn…"), and line 420
-    ("the final programme in autumn 2026"). Review each; at minimum update the two
-    the team flagged.
   - **Effort:** Small.
-  - **Open question:** Do we change *every* "autumn" mention or only the two flagged
-    spots?
 
-- [ ] **7. "Planning board" → "team"**
-  - **Status:** 🟡 proposed
+- [x] **7. "Planning board" → "team"** ✅ done
+  - **Status:** ✅ done — `#day` morning beat now reads "something our **team** only
+    calls…" in `index.html`.
   - **What:** Under **morning** it says "planning board". We don't refer to ourselves
     as a board — say **"team"** instead.
   - **Why:** Accuracy — matches how we actually describe ourselves.
-  - **Where:** `index.html` line 189 ("planning board only calls…").
   - **Effort:** Small.
 
 - [ ] **8. Update Lotta's photo**
@@ -148,8 +146,8 @@ Second batch of feedback from the team, framed as a to-do checklist.
 
 ## Discussion / next steps
 
-- Prioritise: #1, #6, #7 are quick and low-risk copy fixes; #2 is
-  high-value-for-effort; #3, #4, #5 depend on content/assets we may not have yet.
-- #6, #7 are safe to action now. #8, #9 are blocked on the right photos (and #9 on
-  George's approval).
+- #6, #7 are done (copy fixes, live in `index.html`). #4 is done (testimonials).
+- Remaining: #1 is a quick low-risk copy fix; #2 is high-value-for-effort; #3, #5
+  depend on content/assets we may not have yet.
+- #8, #9 are blocked on the right photos (and #9 on George's approval).
 - Decide which of these we commit to before launch vs. park for later.
