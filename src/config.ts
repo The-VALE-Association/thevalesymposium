@@ -10,7 +10,7 @@
  *  - "evt-…" ID    → full embedded in-page checkout (nicest). Find it on the
  *                    Luma event page → Share → Embed (it shows the evt-… ID).
  */
-export const LUMA_EVENT_ID = "4i6hyd8c";
+export const LUMA_EVENT_ID = "evt-I5ru2gq9fsZGAYi";
 
 /** Public contact address used across the page. */
 export const CONTACT_EMAIL = "george@thevale.eu";
