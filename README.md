@@ -66,9 +66,12 @@ Hosted on Vercel (team **The VALE**), project `thevalesymposium`, domain
 
 ## Design notes
 
-- Palette: night teal `#050E12` base, brand orange `#FFA023` as the single accent
-  (the "lanyard thread"), teal `#94DED8` for line work – per The VALE Brand Guide,
-  with an event-specific cinematic treatment.
+- Palette: night teal `#050E12` base; **Lotus Pink `#FF5757`** as the Symposium
+  lead accent (chapter marks, nav, emphasis, the CTA) with **Brick Red `#A74B4B`**
+  as its dark ink on the paper section; VALE orange `#FFA023` / `#FFC880` as the
+  warm secondary thread (date lines, labels, ticker, hovers); teal `#94DED8` for
+  line work – Symposium sub-brand colours per the Forum 2026 brand board, over
+  the VALE base, with an event-specific cinematic treatment.
 - Type: Roboto Condensed (titles, uppercase) + Roboto (body), self-hosted via
   Fontsource – no external font requests.
 - Motion respects `prefers-reduced-motion` (snow off, reveals instant).

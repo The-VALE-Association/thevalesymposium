@@ -88,20 +88,27 @@ professional."_
 
 Second batch of feedback from the team, framed as a to-do checklist.
 
-- [ ] **5. Match the Symposium brand colours (not just VALE)**
-  - **Status:** 🟡 proposed
+- [x] **5. Match the Symposium brand colours (not just VALE)** ✅ done
+  - **Status:** ✅ done — moved to a blended two-tone Symposium palette in
+    `src/style.css`: **Lotus Pink `#FF5757`** is now the lead accent (chapter
+    marks, active rail nav, selection/focus, emphasized text, big numbers, and
+    the primary "Reserve your free seat" button, with **Brick Red `#A74B4B`**
+    as the dark accent on the light programme section); VALE orange
+    `#FFA023` / `#FFC880` stays as the warm secondary thread (date lines,
+    labels, ticker, testimonial names, hovers) — mirroring the brand board's
+    pink-block-with-orange-text pairing. Contrast checked (pink on night
+    ≈ 6.3:1; brick on paper ≈ 5:1, better than the previous dark orange).
+    `public/og.png` regenerated.
   - **What:** The site currently leans heavily on the VALE palette. It looks good
     and VALE-coded is fine, but we have **specific Symposium colours** — nudge the
     design to match those better.
   - **Why:** Stronger identity for the event itself, distinct from the parent VALE
     brand.
   - **Where:** Palette is defined in `src/style.css` / CSS custom properties (see
-    "Design notes" in `README.md`: night teal `#050E12`, brand orange `#FFA023`,
-    teal `#94DED8`). Would need the official Symposium colour values.
-  - **Effort:** Medium — mostly a palette swap, but needs care so contrast/legibility
-    hold.
-  - **Open question:** What are the exact Symposium colour hex values, and do they
-    replace or complement the VALE accent?
+    "Design notes" in `README.md`).
+  - **Resolved question:** The Symposium colours are Lotus Pink `#FF5757` and
+    Brick Red `#A74B4B` (per the Forum 2026 brand board); they **complement**
+    the VALE accent rather than replace it.
 
 - [x] **6. "Autumn 2026" → "December 2026"** ✅ done
   - **Status:** ✅ done — updated all three mentions in `index.html`:
@@ -164,8 +171,8 @@ Second batch of feedback from the team, framed as a to-do checklist.
 
 ## Discussion / next steps
 
-- #6, #7, #10 are done (live in `index.html`). #4 is done (testimonials).
-- Remaining: #1 is a quick low-risk copy fix; #2 is high-value-for-effort; #3, #5
-  depend on content/assets we may not have yet.
+- #4, #5, #6, #7, #10 are done (testimonials, Symposium palette, copy fixes).
+- Remaining: #1 is a quick low-risk copy fix; #2 is high-value-for-effort; #3
+  depends on content we may not have yet.
 - #8, #9 are blocked on the right photos (and #9 on George's approval).
 - Decide which of these we commit to before launch vs. park for later.
