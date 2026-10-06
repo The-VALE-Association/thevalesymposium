@@ -243,11 +243,18 @@ A full review of the live page. Each item was approved or rejected by Erik.
 - ✅ **Travel pop-up** — removed the "travelling as a group? we're happy to help"
   offer.
 
+- ✅ **Programme rewritten as a timetable** — the zigzag photo "beats" and
+  tagline copy read as generic/AI-made; replaced by a plain provisional
+  timetable from the Notion schedule (Symposium HQ), with confirmed sessions in
+  their slots. "When" in the at-a-glance strip now says 10:30 to around 17:30.
+- ✅ **Testimonials replaced** — three short, unattributed quotes from the
+  curated set in the North Star repo (`config/evaluations.ts`), replacing the
+  long named ones and the 2022 "webinar" quote.
+
 **Open**
 
 - 🟡 **Global Shapers Hamburg logo** — shown as text until we have the hub's
   official logo file (ask Jan). Drop it in `public/logos/partners/` and swap the
   `.partner-name` span for an `<img>`.
-- 🟡 **2022 "webinar" testimonial** — maybe trim or replace.
 - ⚪ **Concrete programme detail** (time blocks, workshop topics, takeaways) —
   no content yet; see #3.
