@@ -227,8 +227,15 @@ A full review of the live page. Each item was approved or rejected by Erik.
   be.boosted (official white logo from be-boosted.org) and Global Shapers
   Hamburg Hub.
 
+- ✅ **First confirmed sessions** — session cards inside the programme beats
+  (no speaker bios, to keep the page light): Erik's gamified AI-learning session
+  in the morning; be.boosted's 75-min workshop on hybrid teams in the afternoon
+  (description from Natalia, with their logo). Source: Notion → Symposium HQ.
+- ✅ **Theme question** — "look like now?" → "look like in the hybrid work era?"
+
 **Open**
 
+- 🟡 **Erik's session copy** — title and text are a first draft; Erik to refine.
 - 🟡 **Global Shapers Hamburg logo** — shown as text until we have the hub's
   official logo file (ask Jan). Drop it in `public/logos/partners/` and swap the
   `.partner-name` span for an `<img>`.
