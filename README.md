@@ -43,10 +43,12 @@ tuned with inline `object-position` styles on each `<img>`.
 Everything user-visible lives in **`index.html`** – copy is plain HTML, no build-time
 templating:
 
-- **Programme** – the timetable in `#day`: one `.slot` per time (time, title,
-  short copy). Confirmed sessions get a byline; workshops sit as `.slot-sub`
-  under the 13:00 slot. Quieter rows (doors, lunch, breaks) use `.slot--minor`.
-  Longer session texts and bios go in a dialog (see `#d-session-erik`).
+- **Programme** – a teaser, not a full timetable: the `.lineup` in `#day` holds
+  one `.act` card per confirmed session (cutout photo on a brand colour, title,
+  one-line hook, speaker + one credential, "More" pop-up for the full text and
+  bio). The dashed `.act--locked` card stands in for what's not announced yet –
+  swap it for a real card when it is. Speaker cutouts live in `public/speakers/`
+  (transparent WebP, ~640px tall).
 - **Testimonials** – the `.voices` section. Quotes come from the curated,
   unattributed set in the North Star repo (`config/evaluations.ts`); keep them
   verbatim and nameless.

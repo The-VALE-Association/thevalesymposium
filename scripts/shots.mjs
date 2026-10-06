@@ -32,7 +32,7 @@ const stops = [
   ["02-room", ".room-collage"],
   ["03-question-4", ".q-step:nth-child(4)"],
   ["04-day-top", "#day .h2"],
-  ["05-timetable", ".timetable"],
+  ["05-lineup", ".lineup"],
   ["06-voices", ".voices-grid"],
   ["07-people", "#people .people-grid"],
   ["08-stats", ".stats"],

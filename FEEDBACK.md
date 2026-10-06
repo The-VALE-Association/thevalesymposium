@@ -243,10 +243,12 @@ A full review of the live page. Each item was approved or rejected by Erik.
 - ✅ **Travel pop-up** — removed the "travelling as a group? we're happy to help"
   offer.
 
-- ✅ **Programme rewritten as a timetable** — the zigzag photo "beats" and
-  tagline copy read as generic/AI-made; replaced by a plain provisional
-  timetable from the Notion schedule (Symposium HQ), with confirmed sessions in
-  their slots. "When" in the at-a-glance strip now says 10:30 to around 17:30.
+- ✅ **Programme as a teaser** — the zigzag photo "beats" and tagline copy read
+  as generic/AI-made. Replaced by a short line-up: speaker cards with cutout
+  photos for the confirmed sessions (Erik; Natalia Paley / be.boosted), a locked
+  "Keynote – announced in November" card, and a one-line day summary. Full
+  descriptions and bios sit behind "More". "When" in the at-a-glance strip now
+  says 10:30 to around 17:30.
 - ✅ **Testimonials replaced** — three short, unattributed quotes from the
   curated set in the North Star repo (`config/evaluations.ts`), replacing the
   long named ones and the 2022 "webinar" quote.
