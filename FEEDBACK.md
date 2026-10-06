@@ -253,8 +253,12 @@ A full review of the live page. Each item was approved or rejected by Erik.
   not the whole programme; a compact provisional day strip (10:30–17:30) sits
   above the cards, each card shows its time slot, and Erik's card carries a
   VALE badge to match be.boosted's.
-- ✅ **People section trimmed** — three paragraphs → one, plus the welcome line;
-  the keynote line moved out (the locked keynote card covers it).
+- ✅ **Tulle's closing plenary** — fourth featured card (16:10), cutout from her
+  Slack photo. Logos moved off the photos into each speaker's byline. Day strip:
+  "Interactive simulation", "Breakout sessions", "Post-mingle"; no raffle promised.
+- ✅ **People section trimmed** — the fifty youth leaders travelling in for the
+  Forum framed as a draw, with everyone else in the room too; youth-leader
+  definition kept; keynote line moved out (the locked keynote card covers it).
 - ✅ **Testimonials replaced** — three short, unattributed quotes from the
   curated set in the North Star repo (`config/evaluations.ts`), replacing the
   long named ones and the 2022 "webinar" quote.
