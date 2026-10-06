@@ -69,7 +69,7 @@ Hosted on Vercel (team **The VALE**), project `thevalesymposium`, domain
 - Palette: night teal `#050E12` base; **Lotus Pink `#FF5757`** as the Symposium
   lead accent (chapter marks, nav, emphasis, the CTA) with **Brick Red `#A74B4B`**
   as its dark ink on the paper section; VALE orange `#FFA023` / `#FFC880` as the
-  warm secondary thread (date lines, labels, ticker, hovers); teal `#94DED8` for
+  warm secondary thread (date lines, labels, hovers); teal `#94DED8` for
   line work – Symposium sub-brand colours per the Forum 2026 brand board, over
   the VALE base, with an event-specific cinematic treatment.
 - Type: Roboto Condensed (titles, uppercase) + Roboto (body), self-hosted via

@@ -14,7 +14,8 @@ professional."_
 
 ## 1. CTA copy — "Reserve your free seat" → "Join the priority list"
 
-- **Status:** 🟡 proposed
+- **Status:** ⚪ parked — no longer needed: `LUMA_EVENT_ID` is set and Luma
+  registration is live, so "Reserve your free seat" now matches the real journey.
 - **What:** Change the primary call-to-action from **"Reserve your free seat"** to
   **"Join the priority list"** until registration is actually open.
 - **Why:** The current wording implies you can book a seat now. Until Luma
@@ -32,7 +33,8 @@ professional."_
 
 ## 2. Add an "At a glance" section near the top
 
-- **Status:** 🟡 proposed
+- **Status:** ✅ done — `.glance` block sits straight after the hero (when, where,
+  who, entry, language).
 - **What:** A short **"At a glance"** block high on the page with the essentials:
   - Date (5 December 2026, Hamburg)
   - Approximate times (start / end)
@@ -171,8 +173,54 @@ Second batch of feedback from the team, framed as a to-do checklist.
 
 ## Discussion / next steps
 
-- #4, #5, #6, #7, #10 are done (testimonials, Symposium palette, copy fixes).
-- Remaining: #1 is a quick low-risk copy fix; #2 is high-value-for-effort; #3
-  depends on content we may not have yet.
+- #2, #4, #5, #6, #7, #10 are done (at a glance, testimonials, Symposium
+  palette, copy fixes). #1 is parked now that registration is live.
+- Remaining: #3 depends on programme content we don't have yet.
 - #8, #9 are blocked on the right photos (and #9 on George's approval).
 - Decide which of these we commit to before launch vs. park for later.
+
+---
+
+# Round 3 — page review (October 2026)
+
+A full review of the live page. Each item was approved or rejected by Erik.
+
+**Done**
+
+- ✅ **Chapter rail** — no chapter is highlighted on the hero or in the unnumbered
+  sections between chapters (previously the last-visited chapter stayed lit).
+- ✅ **At-a-glance grid** — five columns on desktop; on mobile "When" spans the
+  full width, then pairs. No orphaned "Language" row.
+- ✅ **Readability** — body copy moved from Roboto 300 to 400; the large theme
+  lines stay at 300.
+- ✅ **Showcase caption** — now explains the past edition was a single evening and
+  this year is a full day (was "one evening, fully present", which contradicted
+  "one full day"). Em dash replaced with the page's en dash.
+- ✅ **Testimonials heading** — "Voices from past editions" → "Voices from The
+  VALE", since two of the three quotes are from the Course.
+- ✅ **Programme timing** — the programme is released piece by piece through
+  November; the `#day` lede, day note, and travel dialog say so (was "December 2026").
+- ✅ **Ticker removed** — it was the third repeat of the audience list.
+- ✅ **Venue copy** — Glühwein line dropped (not something we can promise); travel
+  dialog now points to direct ICE connections from German cities, since the
+  audience is mostly German. The venue chapter itself stays.
+- ✅ **Fewer repeats** — removed the chips on the register card (they repeated the
+  sentence below them) and "free" from the People lede.
+- ✅ **Theme section** — four full-screen steps → three: the question and the
+  "one full day" answer now share the last step.
+- ✅ **Feedback file** — #1 parked, #2 done.
+
+**Rejected / kept as is**
+
+- Luma fallback link, reserve buttons without JavaScript, hero sun position —
+  working as intended.
+- Team section portrait size — kept.
+
+**Open**
+
+- 🟡 **Section order** — proposal: hero → glance → theme → programme → people +
+  testimonials → register → team → host + partners. Under discussion.
+- 🟡 **Rail labels for the new order** — depends on the section order.
+- 🟡 **2022 "webinar" testimonial** — maybe trim or replace.
+- ⚪ **Concrete programme detail** (time blocks, workshop topics, takeaways) —
+  no content yet; see #3.

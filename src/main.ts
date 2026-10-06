@@ -64,16 +64,20 @@ window.addEventListener("scroll", onScroll, { passive: true });
 {
   const links = $$<HTMLAnchorElement>("[data-rail]");
   const byId = new Map(links.map((a) => [a.getAttribute("href")!.slice(1), a]));
+  // Highlight the chapter crossing the middle of the viewport; clear the rail
+  // when none does (the hero, or the unnumbered sections between chapters).
+  const live = new Set<string>();
   const io = new IntersectionObserver(
-    (entries) =>
+    (entries) => {
       entries.forEach((e) => {
-        const link = byId.get((e.target as HTMLElement).id);
-        if (!link) return;
-        if (e.isIntersecting) {
-          links.forEach((a) => a.removeAttribute("aria-current"));
-          link.setAttribute("aria-current", "true");
-        }
-      }),
+        const id = (e.target as HTMLElement).id;
+        if (e.isIntersecting) live.add(id);
+        else live.delete(id);
+      });
+      const current = [...live].pop();
+      links.forEach((a) => a.removeAttribute("aria-current"));
+      if (current) byId.get(current)?.setAttribute("aria-current", "true");
+    },
     { rootMargin: "-42% 0px -42% 0px" }
   );
   ["question", "day", "people", "place", "register", "team"].forEach((id) => {
