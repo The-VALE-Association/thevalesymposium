@@ -280,68 +280,8 @@
       </dl>
     </section>
 
-    <!-- ============ 04 · THE PLACE ============ -->
-    <section class="place" id="place" aria-labelledby="p-title">
-      <p class="chapter-mark" data-reveal>04 – THE VENUE</p>
-      <h2 class="place-title" id="p-title" data-reveal>HAMBURG</h2>
-      <p class="place-coords" data-reveal>53.55° N&ensp;–&ensp;9.99° E</p>
-      <svg class="elbe" viewBox="0 0 900 140" aria-hidden="true" data-reveal>
-        <path class="elbe-line" d="M -10 96 C 120 60, 200 128, 330 100 C 430 78, 470 40, 590 58 C 700 74, 760 36, 910 52" />
-        <g class="venue-dot">
-          <circle cx="470" cy="46" r="5"></circle>
-          <circle class="venue-pulse" cx="470" cy="46" r="5"></circle>
-          <text x="470" y="24" text-anchor="middle">VENUE – REVEALED SOON</text>
-        </g>
-      </svg>
-      <p class="place-lede" data-reveal>
-        Hamburg in December: harbour lights and short, cold days. We’re locking in a venue
-        with character, easy to reach – somewhere that makes a day feel like an occasion.
-      </p>
-      <div class="place-cta" data-reveal>
-        <button class="btn-ghost" type="button" data-dialog="d-travel">Plan your trip</button>
-      </div>
-    </section>
-
-    <!-- ============ HOSTED BY ============ -->
-    <section class="host" id="host" aria-labelledby="h-title">
-      <img class="host-mark" src="/logos/vale-lockup-white.svg" alt="The VALE" width="170" height="205" data-reveal />
-      <h2 class="visually-hidden" id="h-title">Hosted by The VALE</h2>
-      <p class="host-lede" data-reveal>
-        The Symposium is hosted by <strong>The VALE</strong> – The Value-driven Advanced Leadership
-        Association, an international non-profit specialising in youth leadership education.
-        We support the creation of aware, skilled, and value-driven young leaders for a peaceful,
-        inclusive, and sustainable world.
-      </p>
-      <div class="host-cta" data-reveal>
-        <button class="btn-ghost" type="button" data-dialog="d-vale">More about The VALE</button>
-        <a class="btn-ghost" href="https://www.thevale.eu" target="_blank" rel="noopener">thevale.eu ↗</a>
-      </div>
-    </section>
-
-    <!-- ============ PARTNERS ============ -->
-    <section class="partners" aria-labelledby="pa-title">
-      <div class="partners-inner partners-inner--split">
-        <div class="partners-top">
-          <div class="partners-head">
-            <p class="chapter-mark partners-mark">BUILT WITH PARTNERS</p>
-            <h2 class="partners-title" id="pa-title">This Symposium will only be as good as the network behind it.</h2>
-          </div>
-          <div class="partners-cta">
-            <p class="partners-copy">If you believe in the cause, there are many ways to be part of it. Write to George at <a href="mailto:george@thevale.eu">george@thevale.eu</a> – we’d love to talk.</p>
-            <a class="btn-ghost" href="mailto:george@thevale.eu?subject=Partnering%20–%20The%20VALE%20Symposium%202026">Partner with us →</a>
-          </div>
-        </div>
-        <ul class="partners-ways">
-          <li><span class="way-lead">Backing the Symposium.</span> Sponsoring the catering, the venue, travel grants for participants from further afield, the keynote, or the documentation that lets the day’s ideas travel beyond the room.</li>
-          <li><span class="way-lead">Bringing your people.</span> Opening the doors of your network so the right Hamburg practitioners, NGO leaders, and civil society colleagues can be in the room.</li>
-          <li><span class="way-lead">Contributing to the programme.</span> Proposing a speaker, a workshop, or a perspective from your field that belongs in this conversation.</li>
-          <li><span class="way-lead">Lending what you’ve got.</span> A venue we should know about, AV gear, design work, documentation skills, or anything else that helps us put on a Symposium worthy of the topic.</li>
-        </ul>
-      </div>
-    </section>
-
     <!-- ============ VOICES (testimonials) ============ -->
-    <section class="voices" aria-labelledby="v-title">
+    <section class="voices" aria-labelledby="v-title" data-chapter="people">
       <div class="voices-inner">
         <p class="chapter-mark" data-reveal>VOICES FROM THE VALE</p>
         <h2 class="h2" id="v-title" data-reveal>WHAT PEOPLE<br />TAKE HOME.</h2>
@@ -387,8 +327,30 @@
       </div>
     </section>
 
+    <!-- ============ 04 · THE PLACE ============ -->
+    <section class="place" id="place" aria-labelledby="p-title">
+      <p class="chapter-mark" data-reveal>04 – THE VENUE</p>
+      <h2 class="place-title" id="p-title" data-reveal>HAMBURG</h2>
+      <p class="place-coords" data-reveal>53.55° N&ensp;–&ensp;9.99° E</p>
+      <svg class="elbe" viewBox="0 0 900 140" aria-hidden="true" data-reveal>
+        <path class="elbe-line" d="M -10 96 C 120 60, 200 128, 330 100 C 430 78, 470 40, 590 58 C 700 74, 760 36, 910 52" />
+        <g class="venue-dot">
+          <circle cx="470" cy="46" r="5"></circle>
+          <circle class="venue-pulse" cx="470" cy="46" r="5"></circle>
+          <text x="470" y="24" text-anchor="middle">VENUE – REVEALED SOON</text>
+        </g>
+      </svg>
+      <p class="place-lede" data-reveal>
+        Hamburg in December: harbour lights and short, cold days. We’re locking in a venue
+        with character, easy to reach – somewhere that makes a day feel like an occasion.
+      </p>
+      <div class="place-cta" data-reveal>
+        <button class="btn-ghost" type="button" data-dialog="d-travel">Plan your trip</button>
+      </div>
+    </section>
+
     <!-- ============ THE ROOM (photo montage) ============ -->
-    <section class="room" aria-label="Scenes from The VALE">
+    <section class="room" aria-label="Scenes from The VALE" data-chapter="register">
       <div class="room-collage" data-reveal-group>
         <figure class="ph ph-a">
           <img src="/photos/notes-01.jpg" alt="Three participants in orange lanyards deep in conversation at The VALE Symposium" loading="lazy" decoding="async" />
@@ -500,6 +462,58 @@
               <p class="member-country">Germany</p>
             </div>
           </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ HOSTED BY ============ -->
+    <section class="host" id="host" aria-labelledby="h-title" data-chapter="team">
+      <img class="host-mark" src="/logos/vale-lockup-white.svg" alt="The VALE" width="170" height="205" data-reveal />
+      <h2 class="visually-hidden" id="h-title">Hosted by The VALE</h2>
+      <p class="host-lede" data-reveal>
+        The Symposium is hosted by <strong>The VALE</strong> – The Value-driven Advanced Leadership
+        Association, an international non-profit specialising in youth leadership education.
+        We support the creation of aware, skilled, and value-driven young leaders for a peaceful,
+        inclusive, and sustainable world.
+      </p>
+      <div class="host-cta" data-reveal>
+        <button class="btn-ghost" type="button" data-dialog="d-vale">More about The VALE</button>
+        <a class="btn-ghost" href="https://www.thevale.eu" target="_blank" rel="noopener">thevale.eu ↗</a>
+      </div>
+    </section>
+
+    <!-- ============ PARTNERS ============ -->
+    <section class="partners" aria-labelledby="pa-title" data-chapter="team">
+      <div class="partners-inner partners-inner--split">
+        <div class="partners-top">
+          <div class="partners-head">
+            <p class="chapter-mark partners-mark">BUILT WITH PARTNERS</p>
+            <h2 class="partners-title" id="pa-title">This Symposium will only be as good as the network behind it.</h2>
+          </div>
+          <div class="partners-cta">
+            <p class="partners-copy">If you believe in the cause, there are many ways to be part of it. Write to George at <a href="mailto:george@thevale.eu">george@thevale.eu</a> – we’d love to talk.</p>
+            <a class="btn-ghost" href="mailto:george@thevale.eu?subject=Partnering%20–%20The%20VALE%20Symposium%202026">Partner with us →</a>
+          </div>
+        </div>
+        <div class="partners-onboard">
+          <p class="partners-onboard-label">ALREADY ON BOARD</p>
+          <ul class="partner-logos">
+            <li>
+              <a href="https://www.be-boosted.org" target="_blank" rel="noopener">
+                <img src="/logos/partners/be-boosted-white.png" alt="be.boosted – Shaping Future Global Leaders" width="200" height="85" loading="lazy" decoding="async" />
+              </a>
+            </li>
+            <li>
+              <!-- Text stand-in until the hub's official logo file arrives -->
+              <span class="partner-name">Global Shapers<small>Hamburg Hub</small></span>
+            </li>
+          </ul>
+        </div>
+        <ul class="partners-ways">
+          <li><span class="way-lead">Backing the Symposium.</span> Sponsoring the catering, the venue, travel grants for participants from further afield, the keynote, or the documentation that lets the day’s ideas travel beyond the room.</li>
+          <li><span class="way-lead">Bringing your people.</span> Opening the doors of your network so the right Hamburg practitioners, NGO leaders, and civil society colleagues can be in the room.</li>
+          <li><span class="way-lead">Contributing to the programme.</span> Proposing a speaker, a workshop, or a perspective from your field that belongs in this conversation.</li>
+          <li><span class="way-lead">Lending what you’ve got.</span> A venue we should know about, AV gear, design work, documentation skills, or anything else that helps us put on a Symposium worthy of the topic.</li>
         </ul>
       </div>
     </section>

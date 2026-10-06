@@ -743,6 +743,37 @@ main, .site-head, .site-foot, .rail { position: relative; z-index: 1; }
 }
 .partners-cta .partners-copy { margin-top: 0; max-width: 46ch; }
 .partners-cta .partners-copy a { color: var(--txt); }
+.partners-onboard {
+  display: flex; flex-wrap: wrap; align-items: center;
+  gap: 1.2rem clamp(2rem, 5vw, 4rem);
+  padding-bottom: clamp(1.8rem, 4vh, 2.6rem);
+  border-bottom: 1px solid var(--line);
+}
+.partners-onboard-label {
+  font-family: var(--font-display);
+  font-size: 0.66rem; letter-spacing: 0.3em;
+  color: var(--orange);
+}
+.partner-logos {
+  list-style: none; margin: 0; padding: 0;
+  display: flex; flex-wrap: wrap; align-items: center;
+  gap: 1.6rem clamp(2.4rem, 6vw, 4.5rem);
+}
+.partner-logos img { display: block; width: auto; height: clamp(56px, 7vw, 72px); }
+.partner-logos a { display: block; opacity: 0.92; transition: opacity 0.2s; }
+.partner-logos a:hover, .partner-logos a:focus-visible { opacity: 1; }
+.partner-name {
+  display: block;
+  font-family: var(--font-display); font-weight: 700;
+  font-size: 1.35rem; line-height: 1.05;
+  color: var(--txt);
+}
+.partner-name small {
+  display: block; margin-top: 0.3rem;
+  font-weight: 400; font-size: 0.66rem; letter-spacing: 0.28em;
+  text-transform: uppercase; color: var(--muted);
+}
+
 .partners-ways {
   list-style: none;
   margin: 0;

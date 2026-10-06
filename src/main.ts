@@ -65,25 +65,28 @@ window.addEventListener("scroll", onScroll, { passive: true });
   const links = $$<HTMLAnchorElement>("[data-rail]");
   const byId = new Map(links.map((a) => [a.getAttribute("href")!.slice(1), a]));
   // Highlight the chapter crossing the middle of the viewport; clear the rail
-  // when none does (the hero, or the unnumbered sections between chapters).
-  const live = new Set<string>();
+  // when none does (e.g. on the hero).
+  const live = new Set<HTMLElement>();
   const io = new IntersectionObserver(
     (entries) => {
       entries.forEach((e) => {
-        const id = (e.target as HTMLElement).id;
-        if (e.isIntersecting) live.add(id);
-        else live.delete(id);
+        const el = e.target as HTMLElement;
+        if (e.isIntersecting) live.add(el);
+        else live.delete(el);
       });
-      const current = [...live].pop();
+      const el = [...live].pop();
+      const current = el && (el.dataset.chapter ?? el.id);
       links.forEach((a) => a.removeAttribute("aria-current"));
       if (current) byId.get(current)?.setAttribute("aria-current", "true");
     },
     { rootMargin: "-42% 0px -42% 0px" }
   );
-  ["question", "day", "people", "place", "register", "team"].forEach((id) => {
+  // Unnumbered sections join a neighbouring chapter via data-chapter.
+  [...byId.keys()].forEach((id) => {
     const el = document.getElementById(id);
     if (el) io.observe(el);
   });
+  $$("[data-chapter]").forEach((el) => io.observe(el));
 }
 
 /* ---------- dialogs ---------- */

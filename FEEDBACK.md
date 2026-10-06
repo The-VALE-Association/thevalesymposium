@@ -216,11 +216,22 @@ A full review of the live page. Each item was approved or rejected by Erik.
   working as intended.
 - Team section portrait size — kept.
 
+- ✅ **Section order** — now hero → glance → theme → programme → people +
+  testimonials → venue → register → team → host + partners. The sponsor pitch
+  no longer sits right before Register, and testimonials back up the People
+  section directly.
+- ✅ **Chapter rail** — unnumbered sections count as part of a neighbouring
+  chapter (`data-chapter`): testimonials → People, photo montage → Register,
+  host + partners → Team. No unlabelled stretches.
+- ✅ **Partner logos** — "Already on board" row in the Partners section:
+  be.boosted (official white logo from be-boosted.org) and Global Shapers
+  Hamburg Hub.
+
 **Open**
 
-- 🟡 **Section order** — proposal: hero → glance → theme → programme → people +
-  testimonials → register → team → host + partners. Under discussion.
-- 🟡 **Rail labels for the new order** — depends on the section order.
+- 🟡 **Global Shapers Hamburg logo** — shown as text until we have the hub's
+  official logo file (ask Jan). Drop it in `public/logos/partners/` and swap the
+  `.partner-name` span for an `<img>`.
 - 🟡 **2022 "webinar" testimonial** — maybe trim or replace.
 - ⚪ **Concrete programme detail** (time blocks, workshop topics, takeaways) —
   no content yet; see #3.

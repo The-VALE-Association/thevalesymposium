@@ -51,6 +51,9 @@ templating:
   keynotes are announced.
 - **Venue** – search for "REVEALED SOON" (map label) and the copy in `#place` +
   the travel dialog (`#d-travel`).
+- **Partners** – the "Already on board" row (`.partner-logos`) in the Partners
+  section. Logo files live in `public/logos/partners/`; use a white or
+  light version, since the section is dark.
 - **Dialogs** (details-on-demand) – `#d-story`, `#d-travel`, `#d-vale`, `#d-waitlist`
   at the bottom of the page.
 
