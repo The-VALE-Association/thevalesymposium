@@ -542,6 +542,15 @@ main, .site-head, .site-foot, .rail { position: relative; z-index: 1; }
 }
 .session-by { margin-top: 0.7rem; font-size: 0.85rem; color: rgba(20, 23, 26, 0.6); }
 .session-by strong { color: var(--ink); font-weight: 500; }
+.session-more {
+  margin-top: 0.8rem;
+  color: var(--brick);
+  font-family: var(--font-display); font-weight: 700;
+  font-size: 0.74rem; letter-spacing: 0.14em; text-transform: uppercase;
+  border-bottom: 1px solid currentColor;
+  padding-bottom: 0.15em;
+}
+.session-more:hover { color: var(--ink); }
 .session-by--logo {
   display: flex; align-items: center; gap: 1rem;
   margin-top: 0.9rem;
@@ -943,6 +952,7 @@ main, .site-head, .site-foot, .rail { position: relative; z-index: 1; }
 }
 .team-grid {
   list-style: none;
+  max-width: 880px;
   margin: clamp(2.8rem, 7vh, 4.8rem) auto 0;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -961,7 +971,7 @@ main, .site-head, .site-foot, .rail { position: relative; z-index: 1; }
 .member:hover { border-color: var(--teal-24); transform: translateY(-3px); }
 .member-photo {
   margin: 0;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 1 / 1;
   overflow: hidden;
   background: var(--night-3);
 }
@@ -1010,7 +1020,10 @@ main, .site-head, .site-foot, .rail { position: relative; z-index: 1; }
   .team-grid { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 480px) {
-  .team-grid { grid-template-columns: 1fr; max-width: 340px; }
+  .team-grid { gap: 0.8rem; }
+  .member-body { padding: 0.9rem; }
+  .member-name { font-size: 1.05rem; }
+  .member-role { font-size: 0.86rem; }
 }
 
 /* ============================================================
@@ -1138,7 +1151,7 @@ main, .site-head, .site-foot, .rail { position: relative; z-index: 1; }
    DIALOGS
    ============================================================ */
 .dlg {
-  position: relative;
+  position: fixed;
   margin: auto;
   width: min(640px, calc(100vw - 2.4rem));
   max-height: min(84vh, 44rem);
@@ -1160,6 +1173,7 @@ main, .site-head, .site-foot, .rail { position: relative; z-index: 1; }
   font-family: var(--font-display); font-weight: 700;
   font-size: clamp(1.5rem, 3.6vw, 2.1rem);
   letter-spacing: 0.02em;
+  padding-right: 2.6rem;
   margin-bottom: 1.2rem;
 }
 .dlg p { color: var(--muted); font-weight: 400; }

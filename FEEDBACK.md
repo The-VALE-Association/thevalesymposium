@@ -233,9 +233,18 @@ A full review of the live page. Each item was approved or rejected by Erik.
   (description from Natalia, with their logo). Source: Notion → Symposium HQ.
 - ✅ **Theme question** — "look like now?" → "look like in the hybrid work era?"
 
+- ✅ **Erik's session** — Erik's own short description on the card; full
+  description + bio behind "More about the session" (pop-up), to keep the
+  programme compact.
+- ✅ **Pop-ups fixed** — all dialogs (longer story, plan your trip, about The
+  VALE) opened off-screen once the page was scrolled; now pinned to the viewport.
+- ✅ **Organiser cards smaller** — square photos, narrower grid; two per row on
+  mobile.
+- ✅ **Travel pop-up** — removed the "travelling as a group? we're happy to help"
+  offer.
+
 **Open**
 
-- 🟡 **Erik's session copy** — title and text are a first draft; Erik to refine.
 - 🟡 **Global Shapers Hamburg logo** — shown as text until we have the hub's
   official logo file (ask Jan). Drop it in `public/logos/partners/` and swap the
   `.partner-name` span for an `<img>`.
