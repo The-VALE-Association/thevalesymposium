@@ -561,6 +561,8 @@ main, .site-head, .site-foot, .rail { position: relative; z-index: 1; }
 .act-by img { flex: none; height: 30px; width: auto; }
 .act-by strong { display: block; color: var(--ink); font-weight: 500; font-size: 0.95rem; }
 .act-by span { display: block; }
+.act-by-with { margin-top: 0.35rem; }
+.act-by-with b { color: var(--ink); font-weight: 500; }
 .act-more {
   align-self: flex-start;
   margin-top: 0.9rem;

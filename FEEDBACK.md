@@ -256,6 +256,9 @@ A full review of the live page. Each item was approved or rejected by Erik.
 - ✅ **Tulle's closing plenary** — fourth featured card (16:10), cutout from her
   Slack photo. Logos moved off the photos into each speaker's byline. Day strip:
   "Interactive simulation", "Breakout sessions", "Post-mingle"; no raffle promised.
+- ✅ **be.boosted trainers** — Natalia Paley's co-trainers Caroline von Lampe and
+  Pauline Grocholski added (photos + details from Natalia): one group cutout on
+  the workshop card, all three named in the byline and pop-up.
 - ✅ **People section trimmed** — the fifty youth leaders travelling in for the
   Forum framed as a draw, with everyone else in the room too; youth-leader
   definition kept; keynote line moved out (the locked keynote card covers it).
