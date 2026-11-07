@@ -54,8 +54,9 @@ templating:
   verbatim and nameless.
 - **Speakers** – the `#people` section. Swap in names, photos, and bios when
   keynotes are announced.
-- **Venue** – search for "REVEALED SOON" (map label) and the copy in `#place` +
-  the travel dialog (`#d-travel`).
+- **Venue** – Geschwister-Scholl-Stadtteilschule, Glückstädter Weg 70. It appears in
+  the schema.org JSON-LD, the at-a-glance `WHERE`, the map label and copy in
+  `#place`, and the travel dialog (`#d-travel`).
 - **Partners** – the "Already on board" row (`.partner-logos`) in the Partners
   section. Logo files live in `public/logos/partners/`; use a white or
   light version, since the section is dark.

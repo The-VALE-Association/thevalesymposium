@@ -712,6 +712,7 @@ main, .site-head, .site-foot, .rail { position: relative; z-index: 1; }
   letter-spacing: 0.4em; font-size: clamp(0.75rem, 1.6vw, 0.95rem);
   color: var(--orange);
 }
+.place-coords span { white-space: nowrap; }
 .elbe { width: min(780px, 88vw); margin: clamp(2rem, 5vh, 3.4rem) auto 0; overflow: visible; }
 .elbe-line {
   fill: none;
@@ -741,7 +742,10 @@ main, .site-head, .site-foot, .rail { position: relative; z-index: 1; }
   color: var(--muted); font-weight: 400;
   font-size: clamp(1rem, 1.9vw, 1.18rem);
 }
-.place-cta { margin-top: 2.2rem; }
+.place-cta {
+  margin-top: 2.2rem;
+  display: flex; gap: 0.8rem; justify-content: center; flex-wrap: wrap;
+}
 
 /* ============================================================
    PARTNERS
