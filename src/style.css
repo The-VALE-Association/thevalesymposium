@@ -572,7 +572,13 @@ main, .site-head, .site-foot, .rail { position: relative; z-index: 1; }
   border-bottom: 1px solid currentColor; padding-bottom: 0.15em;
 }
 .act-more:hover { color: var(--ink); }
-.act--locked { background: transparent; box-shadow: none; border: 1px dashed rgba(20, 23, 26, 0.25); }
+.act--locked {
+  grid-column: 1 / -1;
+  flex-direction: row;
+  background: transparent; box-shadow: none; border: 1px dashed rgba(20, 23, 26, 0.25);
+}
+.act--locked .act-photo { aspect-ratio: auto; flex: none; width: clamp(96px, 16%, 200px); }
+.act--locked .act-body { justify-content: center; }
 @media (max-width: 1100px) {
   .lineup { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
