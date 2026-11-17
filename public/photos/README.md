@@ -17,6 +17,9 @@ before the registration section (`.room`).
 | `notes-07.jpg` | The VALE team applauding, red lecture hall (Day · morning beat)         |
 | `notes-08.jpg` | Two people celebrating in snowfall (montage)                            |
 | `notes-09.jpg` | Quiet participant writing at a table (People)                           |
+| `venue-snow.jpg` | School sign under snowy pine branches (Venue, left)                  |
+| `venue-summer.jpg` | School building and main entrance, summer (Venue, centre)          |
+| `venue-cafeteria.jpg` | The school's Cafétéria interior (Venue, right)                  |
 
 To swap a photo, overwrite the file (keep the name) or update the `src` in
 `index.html`. Fine-tune the visible crop with the inline

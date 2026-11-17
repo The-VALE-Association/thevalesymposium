@@ -742,6 +742,22 @@ main, .site-head, .site-foot, .rail { position: relative; z-index: 1; }
   color: var(--muted); font-weight: 400;
   font-size: clamp(1rem, 1.9vw, 1.18rem);
 }
+.venue-photos {
+  max-width: 1100px;
+  margin: clamp(2.4rem, 6vh, 3.6rem) auto 0;
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  align-items: center;
+}
+.vp-snow { grid-column: 1 / 5; grid-row: 1; aspect-ratio: 4 / 5; transform: rotate(-2.5deg) translateX(1.2rem); z-index: 1; }
+.vp-main { grid-column: 4 / 10; grid-row: 1; aspect-ratio: 4 / 3; z-index: 2; }
+.vp-cafe { grid-column: 9 / 13; grid-row: 1; aspect-ratio: 4 / 5; transform: rotate(2.5deg) translateX(-1.2rem); z-index: 1; }
+@media (max-width: 760px) {
+  .venue-photos { grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .vp-main { grid-column: 1 / -1; grid-row: 1; }
+  .vp-snow { grid-column: 1; grid-row: 2; transform: rotate(-1.4deg); }
+  .vp-cafe { grid-column: 2; grid-row: 2; transform: rotate(1.4deg) translateY(1rem); }
+}
 .place-cta {
   margin-top: 2.2rem;
   display: flex; gap: 0.8rem; justify-content: center; flex-wrap: wrap;
