@@ -1,5 +1,7 @@
 # The VALE Symposium 2026 – symposium.thevale.eu
 
+Lives in the The-VALE-Association GitHub organisation (moved from erikjsun on 29 Nov 2026); Vercel deploys `main` to production.
+
 Cinematic one-page site for **The VALE Symposium**, Hamburg, **5 December 2026**.
 Hand-built with Vite + TypeScript + vanilla CSS – no framework, no template, ~8 kB of JS.
 Snowfall, a line-drawn mountain panorama, chaptered scrollytelling, details-on-demand
