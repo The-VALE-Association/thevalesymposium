@@ -1,0 +1,16 @@
+# Dependabot opens pull requests when our libraries or GitHub Actions need updates.
+# Delete the npm block if this repo has no package.json.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+    groups:
+      minor-and-patch:
+        update-types: ["minor", "patch"]
