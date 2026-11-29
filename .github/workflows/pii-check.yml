@@ -1,0 +1,19 @@
+# The VALE personal-data check. Runs scripts/pii_check.py (a copy of the one in the
+# handbook repo) on every pull request and every push to main.
+# Once all VALE repos are private, this can instead call the handbook's central
+# workflow: `uses: The-VALE-Association/handbook/.github/workflows/pii-check.yml@main`
+name: Personal data check
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  pii-check:
+    name: Personal data check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Scan for personal data
+        run: python3 scripts/pii_check.py

@@ -9,3 +9,17 @@ dist/
 .DS_Store
 .vercel/
 shots/
+
+# --- The VALE handbook: secrets and data never live in the repo ---
+.env
+.env.*
+!.env.example
+data/
+exports/
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.sql
+*.sqlite
+*.db
