@@ -489,7 +489,7 @@ main, .site-head, .site-foot, .rail { position: relative; z-index: 1; }
 .dayline-list {
   list-style: none; margin: 0.8rem 0 0; padding: 0;
   display: grid;
-  grid-template-columns: repeat(7, minmax(0, 1fr));
+  grid-template-columns: repeat(8, minmax(0, 1fr));
   gap: 0.9rem 1rem;
 }
 .dayline-list li { font-size: 0.88rem; line-height: 1.3; color: rgba(20, 23, 26, 0.72); }
